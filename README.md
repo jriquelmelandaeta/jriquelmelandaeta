@@ -17,6 +17,21 @@ I'm based in Chile, with a university background in Kinesiology and internationa
 | Engineering quality | Automated testing, CI/CD, privacy, authorization boundaries and technical review |
 | Research & development | Experimentation, reproducible methods and the translation of research into practical tools |
 
+## Engineering capabilities
+
+My work covers the full product development cycle, from identifying a problem and defining requirements to reviewing implementation, validating behavior and preparing delivery.
+
+| Area | Practical focus |
+| --- | --- |
+| AI-enabled systems | Agent-assisted workflows, task coordination, evaluation and human review |
+| Application development | Desktop and web applications, user interfaces, structured data and local-first design |
+| Workflow design | Translating operational requirements into usable software and repeatable processes |
+| Quality & reliability | Regression testing, end-to-end validation, accessibility and release readiness |
+| Applied research | Research design, synthetic-data experiments and evidence-based decision support |
+| Product direction | Requirements, prioritization, technical planning and iterative product development |
+
+I work across different types of software and research problems, with a particular interest in technology that combines intelligent automation with human expertise.
+
 ## The Riland ecosystem
 
 Riland is an independent technology initiative bringing together intelligent systems, research and product development. Its projects address distinct problems within a shared operating environment.
@@ -33,7 +48,7 @@ A local-first desktop environment for AI-enabled development workflows, operatio
 
 **Riland Performance System — SportsTech**
 
-A software product designed around coach-led performance workflows in combat sports, connecting technology with the practical needs of physical preparation and athlete monitoring. Its guiding principle is to support professional judgment with structured information.
+A software product designed around coach-led performance workflows in combat sports. Its scope includes athlete profiles, physical assessments, training programs, performance monitoring and coach-led decision support. It connects digital product development with exercise science and the practical demands of physical preparation.
 
 *Focus: web applications, performance management and applied exercise science. Stage: versioned product development.*
 
@@ -51,7 +66,7 @@ An initiative exploring how methods demonstrated through real work can become st
 
 **Riland Labs — Research & experimentation**
 
-An emerging R&D initiative intended to explore new technical approaches, test ideas and inform future projects across the ecosystem.
+An emerging R&D initiative intended to explore new technical approaches, test ideas and inform future projects across the ecosystem. Broader interests include developer productivity, evidence-based software analysis, knowledge systems and AI-assisted multimedia workflows.
 
 *Stage: conceptual research initiative.*
 
