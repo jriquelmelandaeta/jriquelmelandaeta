@@ -1,88 +1,97 @@
 # Joaquín Iván Riquelme Landaeta
 
-**Founder of Riland · Applied AI, intelligent automation & technology R&D**
+**Founder of Riland | Applied AI · Intelligent Automation · Technology R&D**
 
-I build digital products and intelligent systems across software, automation and research. I lead product and technical direction, contribute to architecture and implementation, and review and validate agent-assisted work.
+I build intelligent systems and digital products at the intersection of AI, software and applied research. My work combines product direction, systems design, agent-assisted implementation and technical validation to turn complex workflows into practical solutions.
 
-[LinkedIn](https://www.linkedin.com/in/jriqland/) · Open to remote roles, product work, research collaborations and technical partnerships
+I'm based in Chile, with a university background in Kinesiology and international professional experience in the United States. That combination informs my interest in human-centered technology, evidence-based decisions and multidisciplinary problem-solving.
 
-My university background in Kinesiology and professional experience in the United States inform a practical, human-centered approach to technology.
+[Connect on LinkedIn](https://www.linkedin.com/in/jriqland/) · Open to remote roles, contracts and technical collaboration.
 
-## How I build
+## What I work on
 
-- Start with a real workflow and a clear product purpose.
-- Keep research, prototypes, tested capabilities and released products distinct.
-- Use AI and automation with explicit human oversight, privacy boundaries and validation.
-- Prefer evidence and durable value over activity counts or unsupported impact claims.
+| Focus | Approach |
+| --- | --- |
+| Applied AI & automation | LLM-powered workflows, multi-agent coordination and process automation |
+| Digital products | Product definition, software architecture, implementation and iterative development |
+| Engineering quality | Automated testing, CI/CD, privacy, authorization boundaries and technical review |
+| Research & development | Experimentation, reproducible methods and the translation of research into practical tools |
 
 ## The Riland ecosystem
 
-![Diagram of Riland's operating environment, Sapiens coordination, independent product and research projects, and the conceptual Riland Labs initiative.](assets/riland-ecosystem.svg)
+Riland is an independent technology initiative bringing together intelligent systems, research and product development. Its projects address distinct problems within a shared operating environment.
 
-Riland is the company brand and broader operating environment. Riland Sapiens provides internal operational coordination and governance. Independent products and projects retain their own scopes and technical boundaries.
+![Riland ecosystem: internal AI coordination, research and development, and independent applied technology projects.](assets/riland-ecosystem.svg)
 
-**Riland Labs** is a conceptual R&D initiative, not a standalone product or separate repository at this time.
+### Selected work
 
-## Selected work
+**Riland Sapiens — AI systems & orchestration**
 
-The projects below are in private repositories. These summaries describe their documented purpose and stage; they do not imply that source code, demos or customer deployments are public.
+A local-first desktop environment for AI-enabled development workflows, operational coordination and execution governance. The project explores how intelligent agents can support complex work while preserving authorization, oversight and validation.
 
-### Riland Sapiens
+*Focus: multi-agent workflows, desktop software, automation and governance. Stage: private development.*
 
-An internal, local-first desktop environment for AI-enabled workflows, product coordination and governance across Riland.
+**Riland Performance System — SportsTech**
 
-**Stage:** private development. No public release is presented here.
+A software product designed around coach-led performance workflows in combat sports, connecting technology with the practical needs of physical preparation and athlete monitoring. Its guiding principle is to support professional judgment with structured information.
 
-### Riland Performance System
+*Focus: web applications, performance management and applied exercise science. Stage: versioned product development.*
 
-A private-first sports performance product focused on coach-led workflows in combat sports. Its guiding principle is that software supports professional judgment rather than replacing it.
+**RPS Lab — Applied performance research**
 
-**Stage:** versioned product development in a private repository. No athlete records or client-specific information are included here.
+An independent research initiative exploring reproducible, longitudinal approaches to understanding combat-sport performance.
 
-### RPS Lab
+*Focus: research design, reproducibility and synthetic-data experimentation. Stage: research design.*
 
-An independent research initiative exploring reproducible, longitudinal study of combat-sport performance.
+**Riland Education — Knowledge & learning**
 
-**Stage:** research design and synthetic-only work. No participant data or study findings are presented here.
+An initiative exploring how methods demonstrated through real work can become structured, evidence-based learning experiences.
 
-### Riland Education
+*Focus: knowledge organization, learning methodologies and product discovery. Stage: pre-product.*
 
-An independent pre-product initiative focused on turning methods demonstrated through real work into structured, evidence-based learning.
+**Riland Labs — Research & experimentation**
 
-**Stage:** product discovery. No course or education platform is claimed as launched.
+An emerging R&D initiative intended to explore new technical approaches, test ideas and inform future projects across the ecosystem.
+
+*Stage: conceptual research initiative.*
 
 ## Technical environment
 
-Tools observed across selected project work. Inclusion means used; it is not a claim of expert mastery.
+Technologies and practices used across my project work:
 
-- **AI and orchestration:** LLM integrations, AI-assisted development workflows, multi-agent workflow tooling
-- **Software development:** TypeScript, JavaScript, Node.js, React, Next.js, Electron
-- **Data:** SQLite, PostgreSQL, Supabase, Drizzle ORM
-- **Infrastructure:** GitHub Actions, Vercel
-- **Testing and quality:** Vitest, Playwright, automated build, type, accessibility and security checks
-- **Engineering practice:** privacy-aware design, explicit authorization boundaries, human review and documented validation
+| Domain | Tools & practices |
+| --- | --- |
+| AI & orchestration | LLM integrations, AI agents, agent-assisted software development |
+| Software | TypeScript, JavaScript, Node.js, React, Next.js, Electron |
+| Data | SQLite, PostgreSQL, Supabase, Drizzle ORM |
+| Delivery | Git, GitHub Actions, Vercel |
+| Quality | Vitest, Playwright, build and type checks, accessibility and security validation |
 
-## Engineering evidence
+My role spans product and technical direction, architecture and implementation contributions, and review of agent-assisted work. I value clear requirements, privacy-aware design, explicit authorization and documented validation.
 
-The project descriptions are grounded in repository documentation, implementation and version-control history. Selected private repositories contain automated tests, CI workflows, release records and explicit security or privacy checks. Those sources are not publicly accessible, so this profile makes no independently verifiable code, customer, revenue or impact claims.
+The core project repositories are private. This profile presents their purpose and current development stages; public demonstrations and technical case studies can be added as they are cleared for publication.
 
-I keep private source, infrastructure details and third-party records out of this profile. Public technical examples or case studies will be linked here when they are cleared for release.
+## Let's collaborate
 
-## Opportunities and collaboration
+I'm interested in connecting with people who want to solve meaningful problems through technology:
 
-I welcome conversations about:
+- **Employers and teams:** applied AI, automation, product implementation, technology operations and software quality.
+- **Developers and researchers:** multi-agent systems, software architecture, evaluation, security, reproducible research and applied performance science.
+- **Businesses and partners:** digital products, intelligent workflows and process improvement.
 
-- Remote technology roles, including applied AI and intelligent automation
-- Software and digital product implementation
-- Research and development collaborations
-- Technical partnerships
-- Freelance and contract projects
+Open to remote employment, freelance contracts, international projects and research collaborations.
 
-For professional opportunities, reach me through [LinkedIn](https://www.linkedin.com/in/jriqland/).
+For professional opportunities or to propose a collaboration, [contact me on LinkedIn](https://www.linkedin.com/in/jriqland/).
+
+---
 
 <details>
 <summary>Resumen en español</summary>
 
-Soy fundador de Riland y trabajo en sistemas de IA aplicada, automatización inteligente, productos digitales e I+D tecnológica. Dirijo el producto y su orientación técnica, participo en arquitectura e implementación y valido el trabajo asistido por agentes. Mi formación universitaria en Kinesiología y mi experiencia profesional en Estados Unidos aportan una perspectiva práctica y centrada en las personas.
+Soy fundador de Riland, una iniciativa tecnológica independiente enfocada en inteligencia artificial aplicada, automatización inteligente, desarrollo de productos e investigación multidisciplinaria. Mi trabajo combina dirección de producto, diseño de sistemas, implementación asistida por agentes y validación técnica.
+
+Busco oportunidades profesionales y colaboraciones con desarrolladores, investigadores y empresas interesadas en crear soluciones tecnológicas fiables y útiles.
+
+[Contacto y LinkedIn](https://www.linkedin.com/in/jriqland/).
 
 </details>
