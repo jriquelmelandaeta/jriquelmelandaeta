@@ -1,38 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="680" height="840" viewBox="0 0 680 840" role="img" aria-labelledby="title desc">
-  <title id="title">Riland ecosystem overview</title>
-  <desc id="desc">Riland is the company brand and broader operating environment. Its internal Sapiens system and independent product and research projects include Riland Performance System, RPS Lab and Riland Education. Riland Labs is a conceptual research and development initiative without a separate repository.</desc>
-  <rect x="1" y="1" width="678" height="838" rx="20" fill="#fbfaf7" stroke="#d9d7d0" stroke-width="2"/>
-
-  <text x="32" y="42" fill="#465160" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" font-weight="700" letter-spacing="1.8">RILAND · OPERATING ENVIRONMENT</text>
-  <text x="32" y="76" fill="#171a21" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="21" font-weight="500">Independent scopes. Shared ecosystem.</text>
-
-  <rect x="30" y="102" width="620" height="120" rx="15" fill="#171a21"/>
-  <text x="340" y="148" text-anchor="middle" fill="#ffffff" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="31" font-weight="700" letter-spacing="1.2">RILAND</text>
-  <text x="340" y="187" text-anchor="middle" fill="#e2e5e9" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="21">Company brand · broader operating environment</text>
-
-  <path d="M340 222v22H40v491" fill="none" stroke="#8992a0" stroke-width="2"/>
-  <path d="M40 337h10M40 532h10M40 735h10" fill="none" stroke="#8992a0" stroke-width="2"/>
-  <circle cx="340" cy="244" r="4" fill="#2757d6"/>
-
-  <rect x="50" y="265" width="600" height="145" rx="14" fill="#ffffff" stroke="#cfd4dc" stroke-width="2"/>
-  <rect x="50" y="265" width="6" height="145" rx="3" fill="#2757d6"/>
-  <text x="76" y="298" fill="#2757d6" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" font-weight="700" letter-spacing="1.3">INTERNAL TOOL</text>
-  <text x="76" y="334" fill="#171a21" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="29" font-weight="700">Riland Sapiens</text>
-  <text x="76" y="366" fill="#465160" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="20">Internal coordination and governance</text>
-  <text x="76" y="394" fill="#465160" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="20">Private development</text>
-
-  <rect x="50" y="430" width="600" height="205" rx="14" fill="#ffffff" stroke="#cfd4dc" stroke-width="2"/>
-  <rect x="50" y="430" width="6" height="205" rx="3" fill="#2757d6"/>
-  <text x="76" y="463" fill="#2757d6" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" font-weight="700" letter-spacing="1.3">INDEPENDENT PRODUCT &amp; RESEARCH PROJECTS</text>
-  <text x="76" y="499" fill="#171a21" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="20" font-weight="700">Riland Performance System</text>
-  <text x="76" y="533" fill="#465160" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="20">Versioned product development</text>
-  <text x="76" y="567" fill="#465160" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="20">RPS Lab · research design · synthetic-only</text>
-  <text x="76" y="601" fill="#465160" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="20">Riland Education · pre-product discovery</text>
-
-  <rect x="50" y="660" width="600" height="150" rx="14" fill="#ffffff" stroke="#cfd4dc" stroke-width="2"/>
-  <rect x="50" y="660" width="6" height="150" rx="3" fill="#c4643b"/>
-  <text x="76" y="693" fill="#9c4727" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" font-weight="700" letter-spacing="1.3">CONCEPTUAL INITIATIVE</text>
-  <text x="76" y="731" fill="#171a21" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="29" font-weight="700">Riland Labs</text>
-  <text x="76" y="765" fill="#465160" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="20">Research and development across the ecosystem</text>
-  <text x="76" y="793" fill="#697382" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="18">No separate repository or launched product</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="482" viewBox="0 0 680 482" role="img" aria-labelledby="title desc">
+  <title id="title">Riland technology ecosystem</title>
+  <desc id="desc">Riland connects internal AI coordination through Sapiens, an emerging research initiative called Riland Labs, and independent applied technology projects: Riland Performance System, RPS Lab and Riland Education.</desc>
+  <rect x="1" y="1" width="678" height="480" rx="16" fill="#111820" stroke="#40546a" stroke-width="2"/>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+    <text x="28" y="35" fill="#9eb4c9" font-size="15" font-weight="600" letter-spacing="2">TECHNOLOGY ECOSYSTEM / 01</text>
+    <text x="28" y="83" fill="#f2f6fa" font-size="43" font-weight="700" letter-spacing="4">RILAND</text>
+    <text x="29" y="113" fill="#bdcddd" font-size="21">Intelligence · Research · Applied technology</text>
+    <path d="M28 136H652" stroke="#40546a"/>
+    <rect x="28" y="155" width="302" height="128" rx="10" fill="#1b2632" stroke="#40546a"/>
+    <rect x="350" y="155" width="302" height="128" rx="10" fill="#1b2632" stroke="#40546a"/>
+    <text x="46" y="181" fill="#9fc6e6" font-size="15" font-weight="600" letter-spacing="1">INTERNAL SYSTEM</text>
+    <text x="46" y="215" fill="#f2f6fa" font-size="27" font-weight="700">Sapiens</text>
+    <text x="46" y="242" fill="#bdcddd" font-size="19">AI coordination</text>
+    <text x="46" y="265" fill="#bdcddd" font-size="19">Workflow governance</text>
+    <text x="368" y="181" fill="#9fc6e6" font-size="15" font-weight="600" letter-spacing="1">R&amp;D INITIATIVE</text>
+    <text x="368" y="215" fill="#f2f6fa" font-size="27" font-weight="700">Riland Labs</text>
+    <text x="368" y="242" fill="#bdcddd" font-size="19">Research direction</text>
+    <text x="368" y="265" fill="#bdcddd" font-size="19">Experimentation</text>
+    <rect x="28" y="300" width="624" height="150" rx="10" fill="#1b2632" stroke="#40546a"/>
+    <text x="46" y="327" fill="#9fc6e6" font-size="15" font-weight="600" letter-spacing="1">INDEPENDENT PRODUCT &amp; RESEARCH PROJECTS</text>
+    <path d="M46 339H634" stroke="#40546a"/>
+    <text x="46" y="368" fill="#f2f6fa" font-size="21" font-weight="600">Performance System</text>
+    <text x="634" y="368" text-anchor="end" fill="#bdcddd" font-size="18">Sports technology</text>
+    <text x="46" y="400" fill="#f2f6fa" font-size="21" font-weight="600">RPS Lab</text>
+    <text x="634" y="400" text-anchor="end" fill="#bdcddd" font-size="18">Applied research</text>
+    <text x="46" y="432" fill="#f2f6fa" font-size="21" font-weight="600">Education</text>
+    <text x="634" y="432" text-anchor="end" fill="#bdcddd" font-size="18">Knowledge &amp; learning</text>
+    <text x="28" y="470" fill="#9eb4c9" font-size="13" letter-spacing=".6">SELECTED INITIATIVES · DISTINCT PROJECT SCOPES</text>
+  </g>
 </svg>
