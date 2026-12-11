@@ -1,134 +1,109 @@
 # Joaquín Iván Riquelme Landaeta
 
-**Founder of Riland | Applied AI · Intelligent Automation · Technology R&D**
+**Founder of Riland | Applied AI, Intelligent Automation & Technology R&D**
 
-I build intelligent systems and digital products at the intersection of AI, software and applied research. My work combines product direction, systems design, agent-assisted implementation and technical validation to turn complex workflows into practical solutions.
+I build technology initiatives and digital products that connect applied AI, software and multidisciplinary research. My work spans product direction, systems design, agent-assisted implementation and technical validation.
 
-I'm based in Chile, with a university background in Kinesiology and international professional experience in the United States. That combination informs my interest in human-centered technology, evidence-based decisions and multidisciplinary problem-solving.
+I bring a university background in Kinesiology and international professional experience in the United States to human-centered technology and evidence-informed problem solving. Based in Temuco, Chile.
 
-[Connect on LinkedIn](https://www.linkedin.com/in/jriqland/) · Open to remote roles, contracts and technical collaboration.
+[LinkedIn](https://www.linkedin.com/in/jriqland/) · Open to remote roles, contracts and research or product collaborations.
 
-## What I work on
+## Selected work
 
-| Focus | Approach |
-| --- | --- |
-| Applied AI & automation | LLM-powered workflows, multi-agent coordination and process automation |
-| Digital products | Product definition, software architecture, implementation and iterative development |
-| Engineering quality | Automated testing, CI/CD, privacy, authorization boundaries and technical review |
-| Research & development | Experimentation, reproducible methods and the translation of research into practical tools |
+### Riland Sapiens — AI systems and developer workflows
 
-## Engineering capabilities
+A local-first desktop environment in private development, exploring AI-assisted work, coordination and execution governance.
 
-My work covers the full product development cycle, from identifying a problem and defining requirements to reviewing implementation, validating behavior and preparing delivery.
+**Conversation interface · local test fixture.** This is a cropped view of the real Electron application, captured in an isolated test run with a deterministic test-only executor. The astronomy prompt and response are synthetic; no model or provider was started, no tools or missions were run, and no production records were accessed. The crop limits exposure to the conversation panel.
 
-| Area | Practical focus |
-| --- | --- |
-| AI-enabled systems | Agent-assisted workflows, task coordination, evaluation and human review |
-| Application development | Desktop and web applications, user interfaces, structured data and local-first design |
-| Workflow design | Translating operational requirements into usable software and repeatable processes |
-| Quality & reliability | Regression testing, end-to-end validation, accessibility and release readiness |
-| Applied research | Research design, synthetic-data experiments and evidence-based decision support |
-| Product direction | Requirements, prioritization, technical planning and iterative product development |
+![Cropped Riland Sapiens conversation interface showing a synthetic astronomy question and deterministic reply](assets/showcase/sapiens/conversation-synthetic.png)
 
-I work across different types of software and research problems, with a particular interest in technology that combines intelligent automation with human expertise.
+### Riland Performance System — SportsTech
 
-## The Riland ecosystem
+A coach-oriented software product for performance workflows in combat sports, bringing athlete profiles, physical assessments, training programs and performance monitoring into one development effort. The product is under versioned development.
 
-Riland is an independent technology initiative bringing together intelligent systems, research and product development. Its projects address distinct problems within a shared operating environment.
+**Interface evidence.** These captures show the local RPS application rendered with isolated Playwright fixtures. Names, dates and performance values are synthetic. No athlete, client or production records were accessed, and no new assessment was saved. The captures demonstrate rendered screens and tested list, form and detail navigation; they do not claim production hosting or live backend integration.
 
-![Riland ecosystem: internal AI coordination, research and development, and independent applied technology projects.](assets/riland-ecosystem.svg)
-
-### Selected work
-
-**Riland Sapiens — AI systems & orchestration**
-
-A local-first desktop environment for AI-enabled development workflows, operational coordination and execution governance. The project explores how intelligent agents can support complex work while preserving authorization, oversight and validation.
-
-*Focus: multi-agent workflows, desktop software, automation and governance. Stage: private development.*
-
-**Riland Performance System — SportsTech**
-
-A software product designed around coach-led performance workflows in combat sports. Its scope includes athlete profiles, physical assessments, training programs, performance monitoring and coach-led decision support. It connects digital product development with exercise science and the practical demands of physical preparation.
-
-*Focus: web applications, performance management and applied exercise science. Stage: versioned product development.*
-
-#### Selected interface evidence
-
-Captured from a local build of the versioned RPS application using isolated Playwright QA fixtures. All names, dates and performance values shown are fictional. No client, athlete or production records were accessed, and no new assessment was saved. These images show the rendered interface and browser-tested list, form and detail navigation; they do not evidence production hosting or live backend integration.
-
-**Coach workspace** — Operational overview and responsive coach view.
+**Coach workspace** — Operational overview with synthetic fixture data.
 
 ![Desktop RPS coach workspace with synthetic fixture data](assets/showcase/rps/dashboard-desktop.png)
 
-![Mobile RPS coach workspace with synthetic fixture data](assets/showcase/rps/dashboard-mobile.png)
-
-**Assessment history** — Summary counts, filters and example records.
+**Assessment history** — Filterable list and summary counts using synthetic records.
 
 ![Desktop RPS assessment history with synthetic records](assets/showcase/rps/evaluations-list-desktop.png)
 
+<details>
+<summary>Four additional RPS interface captures</summary>
+
+**Responsive coach workspace**
+
+![Mobile RPS coach workspace with synthetic fixture data](assets/showcase/rps/dashboard-mobile.png)
+
+**Responsive assessment history**
+
 ![Mobile RPS assessment overview with synthetic records](assets/showcase/rps/evaluations-list-mobile.png)
 
-**Assessment flow** — Draft calculation and result history, using separate synthetic fixtures.
+**Assessment draft** — Synthetic 135 kg by 5 repetition input and displayed calculation.
 
-![Desktop RPS assessment form with a synthetic 135 kg by 5 repetition input and calculated estimate](assets/showcase/rps/assessment-form-desktop.png)
+![Desktop RPS assessment form with synthetic input and calculated estimate](assets/showcase/rps/assessment-form-desktop.png)
+
+**Assessment result** — Result and exercise history from a separate synthetic fixture.
 
 ![Desktop RPS assessment result and exercise history using synthetic records](assets/showcase/rps/assessment-result-desktop.png)
 
-**RPS Lab — Applied performance research**
+</details>
 
-An independent research initiative exploring reproducible, longitudinal approaches to understanding combat-sport performance.
+## Riland ecosystem and R&D
 
-*Focus: research design, reproducibility and synthetic-data experimentation. Stage: research design.*
+Riland is an independent technology initiative bringing together intelligent systems, product development and applied research. The projects have distinct purposes and development stages.
 
-**Riland Education — Knowledge & learning**
+![Riland ecosystem overview: intelligent systems, research and independent technology initiatives](assets/riland-ecosystem.svg)
 
-An initiative exploring how methods demonstrated through real work can become structured, evidence-based learning experiences.
+- **Riland Sapiens:** private development of a local-first environment for AI-assisted work and governed coordination.
+- **Riland Performance System:** versioned SportsTech product development, informed by exercise science and coach-led workflows.
+- **RPS Lab:** research initiative in design, focused on reproducible approaches to performance questions.
+- **Riland Education:** pre-product exploration of evidence-based learning experiences.
+- **Riland Labs:** conceptual R&D initiative for exploring technical approaches and informing future projects.
 
-*Focus: knowledge organization, learning methodologies and product discovery. Stage: pre-product.*
+The core project repositories are private. This profile shares selected descriptions and evidence cleared for public viewing.
 
-**Riland Labs — Research & experimentation**
+## Engineering approach
 
-An emerging R&D initiative intended to explore new technical approaches, test ideas and inform future projects across the ecosystem. Broader interests include developer productivity, evidence-based software analysis, knowledge systems and AI-assisted multimedia workflows.
+I work across product discovery, requirements, system design, implementation contributions, review of agent-assisted work and validation. My interests include applied AI, multi-agent workflows, desktop and web products, automation, quality engineering and reproducible research.
 
-*Stage: conceptual research initiative.*
+Technologies used across project work include:
 
-## Technical environment
-
-Technologies and practices used across my project work:
-
-| Domain | Tools & practices |
+| Area | Examples |
 | --- | --- |
-| AI & orchestration | LLM integrations, AI agents, agent-assisted software development |
+| AI & intelligent systems | LLM integrations, AI agents, agent-assisted development |
 | Software | TypeScript, JavaScript, Node.js, React, Next.js, Electron |
 | Data | SQLite, PostgreSQL, Supabase, Drizzle ORM |
-| Delivery | Git, GitHub Actions, Vercel |
-| Quality | Vitest, Playwright, build and type checks, accessibility and security validation |
+| Infrastructure & delivery | Git, GitHub Actions, Vercel |
+| Quality & security | Vitest, Playwright, build and type checks, accessibility, authorization and security validation |
+| R&D | Synthetic-data experiments, research design and evidence-based decision support |
 
-My role spans product and technical direction, architecture and implementation contributions, and review of agent-assisted work. I value clear requirements, privacy-aware design, explicit authorization and documented validation.
+This list reflects tools and practices used in project work; it is not a claim of expert-level mastery of every technology.
 
-The core project repositories are private. This profile presents their purpose and current development stages; public demonstrations and technical case studies can be added as they are cleared for publication.
+## Collaboration
 
-## Let's collaborate
+I welcome conversations about:
 
-I'm interested in connecting with people who want to solve meaningful problems through technology:
+- Remote roles in applied AI, intelligent automation, product engineering and technology R&D.
+- Digital product development and implementation contracts.
+- Research collaboration in multi-agent systems, software quality and applied performance science.
+- Technical partnerships with developers, researchers and businesses.
 
-- **Employers and teams:** applied AI, automation, product implementation, technology operations and software quality.
-- **Developers and researchers:** multi-agent systems, software architecture, evaluation, security, reproducible research and applied performance science.
-- **Businesses and partners:** digital products, intelligent workflows and process improvement.
-
-Open to remote employment, freelance contracts, international projects and research collaborations.
-
-For professional opportunities or to propose a collaboration, [contact me on LinkedIn](https://www.linkedin.com/in/jriqland/).
+For opportunities and project discussions, use the LinkedIn link above.
 
 ---
 
 <details>
 <summary>Resumen en español</summary>
 
-Soy fundador de Riland, una iniciativa tecnológica independiente enfocada en inteligencia artificial aplicada, automatización inteligente, desarrollo de productos e investigación multidisciplinaria. Mi trabajo combina dirección de producto, diseño de sistemas, implementación asistida por agentes y validación técnica.
+Soy fundador de Riland, una iniciativa tecnológica independiente enfocada en inteligencia artificial aplicada, automatización inteligente, desarrollo de productos e investigación multidisciplinaria. Mi trabajo combina dirección de producto, diseño de sistemas, contribuciones de implementación asistida por agentes y validación técnica.
 
-Busco oportunidades profesionales y colaboraciones con desarrolladores, investigadores y empresas interesadas en crear soluciones tecnológicas fiables y útiles.
+Estoy abierto a oportunidades profesionales remotas, contratos y colaboraciones de investigación o desarrollo de productos.
 
-[Contacto y LinkedIn](https://www.linkedin.com/in/jriqland/).
+Para conversar sobre oportunidades, puedes usar el enlace profesional al inicio del perfil.
 
 </details>
