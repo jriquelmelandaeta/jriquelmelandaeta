@@ -30,10 +30,21 @@ A connected body of work across AI systems, SportsTech, developer tooling, and a
 
 A local-first desktop workspace for complex technical work. Sapiens explores how project context, AI-assisted coordination, human review, and clear decision points can work together.
 
-**Stage:** Product development · Electron interface evidence.
+**Stage:** Product development · Electron & renderer interface evidence.
 
 <p align="center"><img src="assets/showcase/sapiens/conversation-synthetic.png" alt="Riland Sapiens Electron conversation workspace displaying a synthetic astronomy exchange" width="100%"></p>
 <p align="center"><sub>Real application interface · deterministic synthetic conversation.</sub></p>
+
+<details>
+<summary>View observability and multi-agent governance captures</summary>
+
+<p align="center"><img src="assets/showcase/sapiens/progress-visualization.png" alt="Riland Sapiens read-only progress visualization with synthetic roadmap and mission fixtures" width="100%"></p>
+<p align="center"><sub>Read-only progress observability · real renderer interface with synthetic IPC boundary fixtures.</sub></p>
+
+<p align="center"><img src="assets/showcase/sapiens/agent-teams.png" alt="Riland Sapiens explicit agent teams composition view with synthetic fixture data" width="100%"></p>
+<p align="center"><sub>Explicit multi-agent team composition · authority boundaries and synthetic fixture data.</sub></p>
+
+</details>
 
 ### Riland Performance System
 
@@ -49,7 +60,13 @@ A performance product for combat sports, bringing athlete profiles, physical ass
 <p align="center"><sub>Coach workspace · local interface capture with synthetic fixture data.</sub></p>
 
 <details>
-<summary>View assessment and responsive interface captures</summary>
+<summary>View fight-camp planning, performance reports, assessment, and responsive captures</summary>
+
+<p align="center"><img src="assets/showcase/rps/camp-weight-projection-desktop.png" alt="Riland Performance System fight camp planning and weight projection chart with synthetic fixture data" width="100%"></p>
+<p align="center"><sub>Fight-camp periodization &amp; weight-cut safety projection · synthetic fixture data.</sub></p>
+
+<p align="center"><img src="assets/showcase/rps/performance-reports-desktop.png" alt="Riland Performance System longitudinal performance and weekly load report with synthetic fixture data" width="100%"></p>
+<p align="center"><sub>Longitudinal performance &amp; weekly load analytics · synthetic fixture data.</sub></p>
 
 <p align="center"><img src="assets/showcase/rps/assessment-form-desktop.png" alt="Riland Performance System assessment form with synthetic input and calculated estimate" width="100%"></p>
 <p align="center"><sub>Assessment workflow · synthetic fixture input.</sub></p>
