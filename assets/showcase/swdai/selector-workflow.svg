@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc">
+  <title id="title">SWDAI command-line provider selector, composed from real output</title>
+  <desc id="desc">A composed terminal view of the real SWDAI selector in a synthetic workspace. It shows available provider choices and the cancel option. No provider was launched.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1118"/>
+      <stop offset="1" stop-color="#101a22"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#101920"/>
+      <stop offset="1" stop-color="#0c1319"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="24" stdDeviation="24" flood-color="#000" flood-opacity=".32"/>
+    </filter>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#background)"/>
+  <circle cx="1355" cy="138" r="250" fill="#1b3540" opacity=".12"/>
+  <circle cx="240" cy="912" r="300" fill="#153b35" opacity=".10"/>
+
+  <text x="150" y="118" fill="#7eb7a9" font-family="Inter,Segoe UI,sans-serif" font-size="18" font-weight="700" letter-spacing="3">RILAND SWDAI  /  WORKSPACE TOOLING</text>
+  <text x="150" y="174" fill="#e4edf0" font-family="Inter,Segoe UI,sans-serif" font-size="36" font-weight="650">A command-line workflow with provider choice</text>
+  <text x="150" y="215" fill="#9aabb2" font-family="Inter,Segoe UI,sans-serif" font-size="20">Composed view from the real selector output · synthetic workspace context</text>
+
+  <g filter="url(#shadow)">
+    <rect x="150" y="264" width="1300" height="600" rx="18" fill="url(#panel)" stroke="#354951" stroke-width="2"/>
+    <path d="M168 264h1264a18 18 0 0 1 18 18v54H150v-54a18 18 0 0 1 18-18z" fill="#18242c"/>
+    <circle cx="184" cy="300" r="7" fill="#e8837b"/>
+    <circle cx="210" cy="300" r="7" fill="#e7bf70"/>
+    <circle cx="236" cy="300" r="7" fill="#7db79b"/>
+    <text x="800" y="307" text-anchor="middle" fill="#a9b8bc" font-family="Inter,Segoe UI,sans-serif" font-size="16" font-weight="600" letter-spacing="1.5">SYNTHETIC WORKSPACE  ·  INTERACTIVE CLI</text>
+
+    <text x="214" y="376" fill="#8ea3aa" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="18">$ swdai</text>
+    <rect x="210" y="405" width="1180" height="2" fill="#26383f"/>
+    <text x="800" y="458" text-anchor="middle" fill="#dce9e5" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="23" font-weight="700" letter-spacing="1.5">SELECCIONAR IA</text>
+
+    <rect x="414" y="491" width="772" height="56" rx="8" fill="#19352f" stroke="#397761"/>
+    <text x="452" y="528" fill="#85d1ad" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="22" font-weight="700">▶  1. Codex</text>
+    <text x="452" y="588" fill="#c5d2d2" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="21">2. Claude</text>
+    <text x="452" y="638" fill="#c5d2d2" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="21">3. Antigravity</text>
+    <text x="452" y="688" fill="#c5d2d2" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="21">4. OpenCode</text>
+    <text x="452" y="738" fill="#c5d2d2" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="21">5. Kimi</text>
+    <text x="452" y="788" fill="#c5d2d2" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="21">6. GLM</text>
+    <text x="1038" y="788" fill="#7fb7aa" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="19">0. Cancelar</text>
+
+    <rect x="210" y="820" width="1180" height="1" fill="#26383f"/>
+    <text x="800" y="849" text-anchor="middle" fill="#8fa1a7" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="16">↑↓ navegar  ·  Enter confirmar  ·  Esc cancelar</text>
+  </g>
+
+  <text x="150" y="920" fill="#b8c7c9" font-family="Inter,Segoe UI,sans-serif" font-size="18" font-weight="600">Capture note</text>
+  <text x="150" y="951" fill="#91a3a9" font-family="Inter,Segoe UI,sans-serif" font-size="17">Local CLI output · synthetic workspace · cancelled before provider launch.</text>
+  <text x="1450" y="951" text-anchor="end" fill="#6f858c" font-family="Inter,Segoe UI,sans-serif" font-size="14" letter-spacing="1.2">COMPOSED FROM REAL OUTPUT</text>
+</svg>
