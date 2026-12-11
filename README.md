@@ -28,7 +28,8 @@ My engineering approach is shaped by a multidisciplinary background: **universit
 ### Riland Sapiens — Governed AI Work &amp; Local-First Desktop
 
 - **Problem:** AI-assisted engineering breaks down when context drifts, agent roles blur, and reported progress diverges from verified state.
-- **Technological Value:** A local-first Electron desktop environment that enforces explicit authority boundaries, read-only progress observability, and deterministic workspace isolation.
+- **Design Objective:** A local-first Electron desktop environment designed to keep agent authority boundaries, read-only progress observability, and workspace isolation explicit.
+- **Demonstrated in Public Evidence:** Real Electron captures rendered with synthetic fixtures showing read-only agent team composition, declared roadmap node counts, and an isolated conversation workspace without live model calls.
 - **Owner Contribution:** Product thesis, authority model, information architecture, acceptance criteria, direct implementation contributions, and review of behavioral evidence.
 - **Competencies:** Electron · Next.js · React · TypeScript · Drizzle/SQLite · multi-agent governance · sandboxed execution boundaries.
 - **Stage:** Private product development · [Read the engineering case study](work/intelligent-work-systems.md).
@@ -54,7 +55,7 @@ My engineering approach is shaped by a multidisciplinary background: **universit
 ### Riland Performance System — Combat-Sport Coaching &amp; SportsTech
 
 - **Problem:** Generic fitness trackers lack combat-sport context—fight-week timelines, readiness alerts, and asymmetric load/injury signals—or blur coaching support with clinical claims.
-- **Technological Value:** Responsive coaching workspace uniting athlete readiness alerts, physical assessments, longitudinal tracking, and 3D anatomical/injury visualization tooling within strict non-clinical boundaries.
+- **Technological Value:** Responsive coaching workspace uniting athlete readiness alerts, physical assessments, longitudinal tracking, and 3D anatomical/injury visualization tooling within non-clinical decision-support boundaries.
 - **Owner Contribution:** Domain workflow modeling (from kinesiology and combat-sport conditioning), product direction, implementation contributions, and automated browser/accessibility QA.
 - **Competencies:** Next.js · React · TypeScript · Supabase · Three.js (`@react-three/fiber`) · Vitest · Playwright · `axe-core`.
 - **Stage:** Versioned product development (`v0.62`) · [Read the engineering case study](work/sportstech-and-performance.md).
@@ -96,7 +97,7 @@ Beyond conventional web applications, my work centers on **native tooling, shell
   </picture>
 </p>
 
-<p align="center"><sub>Left: verbatim output from isolated temporary-sandbox SWDAI test scripts verifying relocatable execution, concurrent PTY isolation, and read-only contract checks.</sub></p>
+<p align="center"><sub>Left: editorial extracts recomposed from isolated temporary-sandbox SWDAI test runs (internal script names, mission IDs, and host paths omitted).</sub></p>
 
 ---
 

@@ -25,11 +25,11 @@ Key engineering decisions:
 
 ## Validation &amp; demonstrated outcome
 
-The SWDAI repository maintains a shell runtime, interactive CLI, and isolated test scripts, complemented by modular Linux audit and rollback tooling. Demonstrated execution in an isolated temporary-sandbox test run verified three behaviors directly:
+The SWDAI repository maintains a shell runtime, interactive CLI, and isolated test suites, complemented by modular Linux audit and rollback tooling. Observed execution in isolated temporary-sandbox test runs verified three behaviors directly:
 
-- **Relocatable source identity (`test-m1a-relocatable.sh`):** Read-only status execution resolved repository source consistently from checkout, `/tmp`, and nested directories.
-- **Concurrent PTY/session isolation (`test-swdai-siblings.sh`):** Sibling sessions ran in distinct PTYs; terminating the first sibling left the second alive until its own input completed, with zero residual zombie processes.
-- **Core &amp; read-only contract (`test-r1a.sh`):** Source-level contract checks passed under isolated temporary fixtures.
+- **Portable CLI execution:** Read-only status execution resolved repository source identity consistently from checkout, `/tmp`, and nested working directories.
+- **Concurrent session isolation:** Parallel sibling sessions ran in distinct PTYs; terminating the first sibling left the active second sibling intact until its own input completed, with zero residual zombie processes observed.
+- **Behavior &amp; contract validation:** Core runtime contract, read-only proof checks, and remote scaffold validation passed under isolated temporary fixtures.
 
 Internal commands, host details, network topology, and operational configurations remain excluded from public disclosure.
 

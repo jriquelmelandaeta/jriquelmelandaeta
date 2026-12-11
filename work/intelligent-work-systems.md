@@ -10,11 +10,11 @@ AI-assisted software engineering breaks down as projects scale across multiple t
 
 As founder and product owner, I define the product thesis, authority model, information hierarchy, and acceptance criteria. Delivery combines systems design, direct implementation contributions, AI-assisted engineering, agent coordination, and independent technical review of behavioral evidence.
 
-Key product decisions reflected in the public interface:
+Key product design objectives reflected in the public interface:
 
-- **Authority separation:** Team membership is modeled as an explicit read-only composition and never grants implicit execution authority.
+- **Authority separation:** Team membership is modeled as an explicit read-only composition rather than granting implicit execution authority.
 - **Honest observability:** Roadmap node counts are surfaced as declared states rather than fabricated completion percentages.
-- **Local-first framing:** Application state and workspace context are structured for deterministic inspection rather than opaque cloud-only logs.
+- **Local-first framing:** Application state and workspace context are structured for inspectable local workflows rather than opaque cloud-only logs.
 
 ## Engineering disciplines
 
@@ -25,7 +25,7 @@ Key product decisions reflected in the public interface:
 
 ## Validation &amp; demonstrated outcome
 
-The repository includes automated regression suites, window-isolation and worktree-lease E2E tests, and deterministic renderer checks against synthetic IPC boundary fixtures. Publicly demonstrated behavior in this portfolio covers real Electron conversation, agent-team composition, and read-only progress interfaces rendered under synthetic fixtures without live model execution or external certification claims.
+The repository includes automated regression suites, window-isolation and worktree-lease E2E tests, and renderer checks against synthetic IPC boundary fixtures. Publicly demonstrated behavior in this portfolio covers real Electron conversation, agent-team composition, and read-only progress interfaces rendered under synthetic fixtures without live model execution or external certification claims.
 
 [View selected Sapiens evidence](../README.md#riland-sapiens--governed-ai-work--local-first-desktop).
 
