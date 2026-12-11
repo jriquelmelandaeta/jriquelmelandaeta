@@ -1,39 +1,65 @@
 # Joaquín Iván Riquelme Landaeta
 
-**Founder of Riland | Applied AI, Intelligent Automation & Technology R&D**
+**Founder of Riland | Applied AI · Intelligent Automation · Technology R&D**
 
-I build technology initiatives and digital products that connect applied AI, software and multidisciplinary research. My work spans product direction, systems design, agent-assisted implementation and technical validation.
+I build technology initiatives and digital products at the intersection of applied AI, software engineering and multidisciplinary research. My work spans product direction, systems design, implementation contributions and technical validation.
 
-I bring a university background in Kinesiology and international professional experience in the United States to human-centered technology and evidence-informed problem solving. Based in Temuco, Chile.
+My university background in Kinesiology and international professional experience in the United States inform my interest in human-centered technology and evidence-informed problem solving. Based in Temuco, Chile.
 
-[LinkedIn](https://www.linkedin.com/in/jriqland/) · Open to remote roles, contracts and research or product collaborations.
+[LinkedIn](https://www.linkedin.com/in/jriqland/) · Open to remote roles, product contracts and research collaborations.
+
+## Engineering capabilities
+
+My work covers the product development cycle: framing a problem, shaping a useful workflow, guiding implementation and reviewing whether the result meets its goals.
+
+| Area | Practical focus |
+| --- | --- |
+| AI-enabled systems | Agent-assisted workflows, task coordination, evaluation and human review |
+| Application development | Desktop and web applications, user interfaces, structured data and local-first design |
+| Workflow design | Turning operational needs into usable software and repeatable processes |
+| Quality and reliability | Regression and end-to-end validation, accessibility, privacy and release readiness |
+| Applied research | Research design, synthetic-data experiments and evidence-based decision support |
+| Product direction | Requirements, prioritization, technical planning and iterative development |
 
 ## Selected work
 
 ### Riland Sapiens — AI systems and developer workflows
 
-A local-first desktop environment in private development, exploring AI-assisted work, coordination and execution governance.
+A local-first desktop environment exploring AI-assisted development, work coordination and execution governance. It is designed for complex technical work where people need context, oversight and clear decision points.
 
-**Conversation interface · local test fixture.** This is a cropped view of the real Electron application, captured in an isolated test run with a deterministic test-only executor. The astronomy prompt and response are synthetic; no model or provider was started, no tools or missions were run, and no production records were accessed. The crop limits exposure to the conversation panel.
+**Capability map · abstract illustration, not a functional screen.**
 
-![Cropped Riland Sapiens conversation interface showing a synthetic astronomy question and deterministic reply](assets/showcase/sapiens/conversation-synthetic.png)
+![Abstract map of Riland Sapiens themes: work context, AI-assisted coordination, human review and governed workflows](assets/showcase/sapiens/capability-map.svg)
+
+<details>
+<summary>Existing conversation interface capture and provenance</summary>
+
+This is a real Electron application screen from an isolated local test run. The astronomy exchange is synthetic and deterministic; no model, provider, mission or production record was used.
+
+![Riland Sapiens conversation interface showing a synthetic astronomy exchange](assets/showcase/sapiens/conversation-synthetic.png)
+
+</details>
 
 ### Riland Performance System — SportsTech
 
-A coach-oriented software product for performance workflows in combat sports, bringing athlete profiles, physical assessments, training programs and performance monitoring into one development effort. The product is under versioned development.
+A coach-led performance product for combat sports. It brings athlete profiles, physical assessments, training plans and performance monitoring into one development effort, informed by exercise science and the practical needs of coaching.
 
-**Interface evidence.** These captures show the local RPS application rendered with isolated Playwright fixtures. Names, dates and performance values are synthetic. No athlete, client or production records were accessed, and no new assessment was saved. The captures demonstrate rendered screens and tested list, form and detail navigation; they do not claim production hosting or live backend integration.
-
-**Coach workspace** — Operational overview with synthetic fixture data.
+**Coach workspace and assessment flow · synthetic fixture data.**
 
 ![Desktop RPS coach workspace with synthetic fixture data](assets/showcase/rps/dashboard-desktop.png)
 
-**Assessment history** — Filterable list and summary counts using synthetic records.
+![Desktop RPS assessment form with synthetic input and calculated estimate](assets/showcase/rps/assessment-form-desktop.png)
 
-![Desktop RPS assessment history with synthetic records](assets/showcase/rps/evaluations-list-desktop.png)
+**Capability map · abstract illustration, not a product capture or scientific finding.**
+
+![Abstract RPS capability map for anatomy exploration, assessment, planning and performance monitoring](assets/showcase/rps/capability-map.svg)
 
 <details>
 <summary>Four additional RPS interface captures</summary>
+
+**Assessment history**
+
+![Desktop RPS assessment history with synthetic records](assets/showcase/rps/evaluations-list-desktop.png)
 
 **Responsive coach workspace**
 
@@ -43,46 +69,44 @@ A coach-oriented software product for performance workflows in combat sports, br
 
 ![Mobile RPS assessment overview with synthetic records](assets/showcase/rps/evaluations-list-mobile.png)
 
-**Assessment draft** — Synthetic 135 kg by 5 repetition input and displayed calculation.
-
-![Desktop RPS assessment form with synthetic input and calculated estimate](assets/showcase/rps/assessment-form-desktop.png)
-
-**Assessment result** — Result and exercise history from a separate synthetic fixture.
+**Assessment result**
 
 ![Desktop RPS assessment result and exercise history using synthetic records](assets/showcase/rps/assessment-result-desktop.png)
 
 </details>
 
-## Riland ecosystem and R&D
+### Riland SWDAI — CLI and multi-agent workspace
 
-Riland is an independent technology initiative bringing together intelligent systems, product development and applied research. The projects have distinct purposes and development stages.
+A native command-line and workspace tool for organizing and advancing multi-agent project workflows.
 
-![Riland ecosystem overview: intelligent systems, research and independent technology initiatives](assets/riland-ecosystem.svg)
+**Workspace concept · abstract illustration, not a terminal capture.**
 
-- **Riland Sapiens:** private development of a local-first environment for AI-assisted work and governed coordination.
-- **Riland Performance System:** versioned SportsTech product development, informed by exercise science and coach-led workflows.
-- **RPS Lab:** research initiative in design, focused on reproducible approaches to performance questions.
-- **Riland Education:** pre-product exploration of evidence-based learning experiences.
-- **Riland Labs:** conceptual R&D initiative for exploring technical approaches and informing future projects.
+![Abstract illustration of a command-line workspace organizing project context, collaborative work and reviewed outcomes](assets/showcase/swdai/workspace-concept.svg)
 
-The core project repositories are private. This profile shares selected descriptions and evidence cleared for public viewing.
+### Research and development
 
-## Engineering approach
+Riland projects span research, concepts, prototypes, implementation and products. Each initiative has its own purpose and stage.
 
-I work across product discovery, requirements, system design, implementation contributions, review of agent-assisted work and validation. My interests include applied AI, multi-agent workflows, desktop and web products, automation, quality engineering and reproducible research.
+![Illustrative research and product stages from questions and methods through concepts, prototypes and implementation](assets/research-pathway.svg)
 
-Technologies used across project work include:
+- **RPS Lab — Applied performance research.** Research design for reproducible, longitudinal approaches to combat-sport performance questions.
+- **Riland Labs — Technical exploration.** A conceptual initiative for exploring technical approaches and informing future projects.
+- **Riland Education — Knowledge and learning.** Pre-product exploration of evidence-based learning experiences.
+
+![Overview of Riland's distinct technology, product, research and learning initiatives](assets/riland-ecosystem.svg)
+
+## Technical environment
+
+Technologies and practices used across project work:
 
 | Area | Examples |
 | --- | --- |
-| AI & intelligent systems | LLM integrations, AI agents, agent-assisted development |
-| Software | TypeScript, JavaScript, Node.js, React, Next.js, Electron |
-| Data | SQLite, PostgreSQL, Supabase, Drizzle ORM |
-| Infrastructure & delivery | Git, GitHub Actions, Vercel |
-| Quality & security | Vitest, Playwright, build and type checks, accessibility, authorization and security validation |
-| R&D | Synthetic-data experiments, research design and evidence-based decision support |
-
-This list reflects tools and practices used in project work; it is not a claim of expert-level mastery of every technology.
+| AI and intelligent systems | LLM integrations, AI agents and agent-assisted development |
+| Software | TypeScript, JavaScript, Node.js, React, Next.js and Electron |
+| Data | SQLite, PostgreSQL, Supabase and Drizzle ORM |
+| Infrastructure and delivery | Git, GitHub Actions and Vercel |
+| Quality and security | Vitest, Playwright, build and type checks, accessibility, authorization and security validation |
+| R&D | Research design, synthetic-data experiments and evidence-based decision support |
 
 ## Collaboration
 
@@ -93,17 +117,29 @@ I welcome conversations about:
 - Research collaboration in multi-agent systems, software quality and applied performance science.
 - Technical partnerships with developers, researchers and businesses.
 
-For opportunities and project discussions, use the LinkedIn link above.
+For opportunities and project discussions, [connect on LinkedIn](https://www.linkedin.com/in/jriqland/).
 
 ---
 
 <details>
 <summary>Resumen en español</summary>
 
-Soy fundador de Riland, una iniciativa tecnológica independiente enfocada en inteligencia artificial aplicada, automatización inteligente, desarrollo de productos e investigación multidisciplinaria. Mi trabajo combina dirección de producto, diseño de sistemas, contribuciones de implementación asistida por agentes y validación técnica.
+Soy fundador de Riland, una iniciativa tecnológica enfocada en inteligencia artificial aplicada, automatización, desarrollo de productos e investigación multidisciplinaria. Mi trabajo combina dirección de producto, diseño de sistemas, contribuciones de implementación y validación técnica.
 
-Estoy abierto a oportunidades profesionales remotas, contratos y colaboraciones de investigación o desarrollo de productos.
+Mi formación universitaria en Kinesiología y experiencia profesional internacional orientan mi interés por la tecnología centrada en las personas y las decisiones basadas en evidencia. Vivo en Temuco, Chile.
 
-Para conversar sobre oportunidades, puedes usar el enlace profesional al inicio del perfil.
+Estoy abierto a oportunidades profesionales remotas, contratos de desarrollo de productos y colaboraciones de investigación.
+
+[Contacto profesional en LinkedIn](https://www.linkedin.com/in/jriqland/).
+
+</details>
+
+<details>
+<summary>Evidence provenance and disclosure</summary>
+
+- The Sapiens conversation capture is an existing real application view from an isolated deterministic test fixture. Its prompt and response are synthetic.
+- The six RPS interface captures are preserved. They show local interface renders with synthetic fixture data.
+- The Sapiens, SWDAI, RPS capability and research-stage illustrations are original abstract diagrams. They are not functional UI, CLI output, product screenshots or scientific results.
+- No provider calls, productive missions, athlete records, private credentials or internal execution details are represented.
 
 </details>
