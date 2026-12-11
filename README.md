@@ -70,10 +70,8 @@ A performance product for combat sports, bringing athlete profiles, physical ass
 
 A command-line and workspace tool for organizing project context and advancing multi-agent development workflows.
 
-**Stage:** Tooling development · composed CLI interface evidence (synthetic context).
+**Stage:** Tooling development.
 
-<p align="center"><img src="assets/showcase/swdai/selector-workflow.svg" alt="Composed terminal view from real SWDAI selector output in a synthetic workspace; no provider was launched" width="100%"></p>
-<p align="center"><sub>Composed from real CLI output · synthetic workspace · cancelled before provider launch.</sub></p>
 
 ---
 
