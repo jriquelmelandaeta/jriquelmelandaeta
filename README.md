@@ -8,39 +8,32 @@ My university background in Kinesiology and international professional experienc
 
 [LinkedIn](https://www.linkedin.com/in/jriqland/) · Open to remote roles, product contracts and research collaborations.
 
-## Engineering capabilities
-
-My work covers the product development cycle: framing a problem, shaping a useful workflow, guiding implementation and reviewing whether the result meets its goals.
-
-| Area | Practical focus |
-| --- | --- |
-| AI-enabled systems | Agent-assisted workflows, task coordination, evaluation and human review |
-| Application development | Desktop and web applications, user interfaces, structured data and local-first design |
-| Workflow design | Turning operational needs into usable software and repeatable processes |
-| Quality and reliability | Regression and end-to-end validation, accessibility, privacy and release readiness |
-| Applied research | Research design, synthetic-data experiments and evidence-based decision support |
-| Product direction | Requirements, prioritization, technical planning and iterative development |
-
 ## Selected work
 
 ### Riland Sapiens — AI systems and developer workflows
 
+<p><img src="assets/brand/sapiens.png" alt="Riland Sapiens product emblem" width="420"></p>
+
 A local-first desktop environment exploring AI-assisted development, work coordination and execution governance. It is designed for complex technical work where people need context, oversight and clear decision points.
 
-**Capability map · abstract illustration, not a functional screen.**
+**Product interface — conversation workspace**
+
+![Riland Sapiens conversation interface showing a synthetic astronomy exchange](assets/showcase/sapiens/conversation-synthetic.png)
+
+*Real Electron application view with a synthetic, deterministic test exchange.*
+
+<details>
+<summary>Capability overview and evidence context</summary>
 
 ![Abstract map of Riland Sapiens themes: work context, AI-assisted coordination, human review and governed workflows](assets/showcase/sapiens/capability-map.svg)
 
-<details>
-<summary>Existing conversation interface capture and provenance</summary>
-
-This is a real Electron application screen from an isolated local test run. The astronomy exchange is synthetic and deterministic; no model, provider, mission or production record was used.
-
-![Riland Sapiens conversation interface showing a synthetic astronomy exchange](assets/showcase/sapiens/conversation-synthetic.png)
+The diagram is conceptual. The interface capture demonstrates the conversation surface, not live model inference or autonomous execution.
 
 </details>
 
 ### Riland Performance System — SportsTech
+
+<p><img src="assets/brand/rps.png" alt="Riland Performance System application mark" width="150"></p>
 
 A coach-led performance product for combat sports. It brings athlete profiles, physical assessments, training plans and performance monitoring into one development effort, informed by exercise science and the practical needs of coaching.
 
@@ -50,12 +43,8 @@ A coach-led performance product for combat sports. It brings athlete profiles, p
 
 ![Desktop RPS assessment form with synthetic input and calculated estimate](assets/showcase/rps/assessment-form-desktop.png)
 
-**Capability map · abstract illustration, not a product capture or scientific finding.**
-
-![Abstract RPS capability map for anatomy exploration, assessment, planning and performance monitoring](assets/showcase/rps/capability-map.svg)
-
 <details>
-<summary>Four additional RPS interface captures</summary>
+<summary>Four additional RPS interface captures and capability overview</summary>
 
 **Assessment history**
 
@@ -73,6 +62,10 @@ A coach-led performance product for combat sports. It brings athlete profiles, p
 
 ![Desktop RPS assessment result and exercise history using synthetic records](assets/showcase/rps/assessment-result-desktop.png)
 
+**Capability overview — conceptual illustration**
+
+![Abstract RPS capability map for anatomy exploration, assessment, planning and performance monitoring](assets/showcase/rps/capability-map.svg)
+
 </details>
 
 ### Riland SWDAI — CLI and multi-agent workspace
@@ -87,13 +80,31 @@ A native command-line and workspace tool for organizing and advancing multi-agen
 
 Riland projects span research, concepts, prototypes, implementation and products. Each initiative has its own purpose and stage.
 
-![Illustrative research and product stages from questions and methods through concepts, prototypes and implementation](assets/research-pathway.svg)
-
 - **RPS Lab — Applied performance research.** Research design for reproducible, longitudinal approaches to combat-sport performance questions.
 - **Riland Labs — Technical exploration.** A conceptual initiative for exploring technical approaches and informing future projects.
 - **Riland Education — Knowledge and learning.** Pre-product exploration of evidence-based learning experiences.
 
 ![Overview of Riland's distinct technology, product, research and learning initiatives](assets/riland-ecosystem.svg)
+
+<details>
+<summary>Research and product development stages</summary>
+
+![Illustrative research and product stages from questions and methods through concepts, prototypes and implementation](assets/research-pathway.svg)
+
+</details>
+
+## Engineering capabilities
+
+My work covers the product development cycle: framing a problem, shaping a useful workflow, guiding implementation and reviewing whether the result meets its goals.
+
+| Area | Practical focus |
+| --- | --- |
+| AI-enabled systems | Agent-assisted workflows, task coordination, evaluation and human review |
+| Application development | Desktop and web applications, user interfaces, structured data and local-first design |
+| Workflow design | Turning operational needs into usable software and repeatable processes |
+| Quality and reliability | Regression and end-to-end validation, accessibility, privacy and release readiness |
+| Applied research | Research design, synthetic-data experiments and evidence-based decision support |
+| Product direction | Requirements, prioritization, technical planning and iterative development |
 
 ## Technical environment
 
@@ -137,6 +148,7 @@ Estoy abierto a oportunidades profesionales remotas, contratos de desarrollo de 
 <details>
 <summary>Evidence provenance and disclosure</summary>
 
+- Product emblems are existing application assets, not newly designed logos. Nonessential PNG metadata has been removed.
 - The Sapiens conversation capture is an existing real application view from an isolated deterministic test fixture. Its prompt and response are synthetic.
 - The six RPS interface captures are preserved. They show local interface renders with synthetic fixture data.
 - The Sapiens, SWDAI, RPS capability and research-stage illustrations are original abstract diagrams. They are not functional UI, CLI output, product screenshots or scientific results.
