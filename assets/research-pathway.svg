@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="580" viewBox="0 0 1440 580" role="img" aria-labelledby="title desc">
+  <title id="title">Research and development stages</title>
+  <desc id="desc">An illustrative distinction between research, concepts, prototypes, implementation and products. It contains no study findings or project timeline.</desc>
+  <rect width="1440" height="580" fill="#111720"/>
+  <g font-family="Inter,Segoe UI,Arial,sans-serif">
+    <text x="80" y="72" fill="#b9a9ef" font-size="18" font-weight="700" letter-spacing="3">RILAND / RESEARCH &amp; DEVELOPMENT</text>
+    <text x="80" y="128" fill="#f5f4fa" font-size="38" font-weight="700">Different work. Different kinds of evidence.</text>
+    <text x="80" y="166" fill="#b2b0c0" font-size="19">A shared vocabulary for research, exploration and delivery</text>
+    <rect x="1120" y="45" width="240" height="38" rx="19" fill="#28233a" stroke="#4c4268"/>
+    <text x="1240" y="70" text-anchor="middle" fill="#d8c9ff" font-size="18" font-weight="700" letter-spacing="1.5">ILLUSTRATIVE MODEL</text>
+    <path d="M180 300H1258" stroke="#504a63" stroke-width="3"/>
+    <path d="M368 300h36M620 300h36M872 300h36M1124 300h36" stroke="#b7a3ed" stroke-width="3"/>
+    <path d="m394 290 12 10-12 10M646 290l12 10-12 10M898 290l12 10-12 10M1150 290l12 10-12 10" fill="none" stroke="#b7a3ed" stroke-width="3"/>
+    <g>
+      <circle cx="180" cy="300" r="13" fill="#c3b2ff"/>
+      <text x="120" y="252" fill="#bfaef8" font-size="18" font-weight="700" letter-spacing="2">01 / RESEARCH</text>
+      <text x="120" y="350" fill="#f2f0f8" font-size="22" font-weight="650">Questions</text>
+      <text x="120" y="382" fill="#aaa7b8" font-size="18">Methods · evidence</text>
+    </g>
+    <g>
+      <circle cx="432" cy="300" r="13" fill="#b4a0ef"/>
+      <text x="372" y="252" fill="#bfaef8" font-size="18" font-weight="700" letter-spacing="2">02 / CONCEPT</text>
+      <text x="372" y="350" fill="#f2f0f8" font-size="22" font-weight="650">Possibilities</text>
+      <text x="372" y="382" fill="#aaa7b8" font-size="18">Ideas · directions</text>
+    </g>
+    <g>
+      <circle cx="684" cy="300" r="13" fill="#a18bdf"/>
+      <text x="624" y="252" fill="#bfaef8" font-size="18" font-weight="700" letter-spacing="2">03 / PROTOTYPE</text>
+      <text x="624" y="350" fill="#f2f0f8" font-size="22" font-weight="650">Experiments</text>
+      <text x="624" y="382" fill="#aaa7b8" font-size="18">Models · workflows</text>
+    </g>
+    <g>
+      <circle cx="936" cy="300" r="13" fill="#8f7dca"/>
+      <text x="876" y="252" fill="#bfaef8" font-size="18" font-weight="700" letter-spacing="2">04 / IMPLEMENTATION</text>
+      <text x="876" y="350" fill="#f2f0f8" font-size="22" font-weight="650">Working systems</text>
+      <text x="876" y="382" fill="#aaa7b8" font-size="18">Build · validate</text>
+    </g>
+    <g>
+      <circle cx="1188" cy="300" r="13" fill="#7a6cac"/>
+      <text x="1128" y="252" fill="#bfaef8" font-size="18" font-weight="700" letter-spacing="2">05 / PRODUCT</text>
+      <text x="1128" y="350" fill="#f2f0f8" font-size="22" font-weight="650">Useful outcomes</text>
+      <text x="1128" y="382" fill="#aaa7b8" font-size="18">Fit · iteration</text>
+    </g>
+    <rect x="80" y="450" width="1280" height="66" rx="13" fill="#1a1e2b" stroke="#393449"/>
+    <text x="108" y="490" fill="#d7d0e7" font-size="18" font-weight="600">Illustrative stages only</text>
+    <text x="326" y="490" fill="#aaa7b8" font-size="18">Not a project timeline, research result or claim that every initiative follows one path.</text>
+  </g>
+</svg>

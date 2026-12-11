@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="620" viewBox="0 0 1440 620" role="img" aria-labelledby="title desc">
+  <title id="title">Riland Sapiens capability map</title>
+  <desc id="desc">An abstract, non-functional illustration of work context, AI-assisted coordination, human review, and governed workflows.</desc>
+  <rect width="1440" height="620" fill="#0b1220"/>
+  <path d="M0 475C185 390 325 560 530 470s335-22 490-106 262-12 420-95v351H0Z" fill="#111c2e"/>
+  <g font-family="Inter,Segoe UI,Arial,sans-serif">
+    <text x="80" y="74" fill="#7dd3fc" font-size="18" font-weight="700" letter-spacing="3">RILAND / SAPIENS</text>
+    <text x="80" y="132" fill="#f8fafc" font-size="40" font-weight="700">A considered workspace for complex work</text>
+    <text x="80" y="170" fill="#a6b6cc" font-size="20">AI assistance, coordination and human oversight</text>
+    <rect x="1120" y="48" width="240" height="38" rx="19" fill="#12263b" stroke="#31506b"/>
+    <text x="1240" y="73" text-anchor="middle" fill="#9ddcf4" font-size="18" font-weight="700" letter-spacing="1.5">ABSTRACT CONCEPT</text>
+    <path d="M186 332H1254" stroke="#31455e" stroke-width="3"/>
+    <path d="M418 332H506M724 332H812M1030 332H1118" stroke="#67c5df" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="186" cy="332" r="11" fill="#7dd3fc"/>
+    <circle cx="542" cy="332" r="11" fill="#7dd3fc"/>
+    <circle cx="848" cy="332" r="11" fill="#7dd3fc"/>
+    <circle cx="1154" cy="332" r="11" fill="#7dd3fc"/>
+    <g>
+      <rect x="80" y="230" width="270" height="190" rx="18" fill="#142236" stroke="#2b4059"/>
+      <text x="108" y="280" fill="#6f8da9" font-size="18" font-weight="700" letter-spacing="2">01 / CONTEXT</text>
+      <text x="108" y="326" fill="#f1f5f9" font-size="25" font-weight="650">Work with intent</text>
+      <text x="108" y="365" fill="#a6b6cc" font-size="18">Projects, goals and</text>
+      <text x="108" y="391" fill="#a6b6cc" font-size="18">relevant working context</text>
+    </g>
+    <g>
+      <rect x="386" y="230" width="270" height="190" rx="18" fill="#142236" stroke="#2b4059"/>
+      <text x="414" y="280" fill="#6f8da9" font-size="18" font-weight="700" letter-spacing="2">02 / ASSISTANCE</text>
+      <text x="414" y="326" fill="#f1f5f9" font-size="25" font-weight="650">Coordinate effort</text>
+      <text x="414" y="365" fill="#a6b6cc" font-size="18">AI-supported work across</text>
+      <text x="414" y="391" fill="#a6b6cc" font-size="18">connected tasks</text>
+    </g>
+    <g>
+      <rect x="692" y="230" width="270" height="190" rx="18" fill="#142236" stroke="#2b4059"/>
+      <text x="720" y="280" fill="#6f8da9" font-size="18" font-weight="700" letter-spacing="2">03 / OVERSIGHT</text>
+      <text x="720" y="326" fill="#f1f5f9" font-size="25" font-weight="650">Review decisions</text>
+      <text x="720" y="365" fill="#a6b6cc" font-size="18">Keep people present at</text>
+      <text x="720" y="391" fill="#a6b6cc" font-size="18">meaningful decision points</text>
+    </g>
+    <g>
+      <rect x="998" y="230" width="270" height="190" rx="18" fill="#142236" stroke="#2b4059"/>
+      <text x="1026" y="280" fill="#6f8da9" font-size="18" font-weight="700" letter-spacing="2">04 / DELIVERY</text>
+      <text x="1026" y="326" fill="#f1f5f9" font-size="25" font-weight="650">Validate outcomes</text>
+      <text x="1026" y="365" fill="#a6b6cc" font-size="18">Move from intent to</text>
+      <text x="1026" y="391" fill="#a6b6cc" font-size="18">reviewable work</text>
+    </g>
+    <text x="80" y="520" fill="#dbe7f3" font-size="18" font-weight="600">People set direction</text>
+    <text x="80" y="550" fill="#8295ab" font-size="18">Illustrative capability themes · not a functional interface</text>
+    <text x="1360" y="550" text-anchor="end" fill="#60758c" font-size="18" letter-spacing="1.5">LOCAL-FIRST DESKTOP / IN DEVELOPMENT</text>
+  </g>
+</svg>
