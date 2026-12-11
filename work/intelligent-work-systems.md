@@ -2,27 +2,33 @@
 
 [← Portfolio](../README.md)
 
-## Problem
+## Problem &amp; complexity
 
-AI-assisted development becomes harder to manage as a project grows: context, work decisions, evidence and human review need to remain understandable. Sapiens is a private desktop product developed to address that class of problem.
+AI-assisted software engineering breaks down as projects scale across multiple tasks, tools, and agents: context drifts, team roles become ambiguous, and reported progress can diverge from verified reality. The core challenge is designing a local-first desktop environment where human oversight, authority boundaries, and provenance remain explicit without overwhelming the operator.
 
-## My contribution
+## Owner contribution &amp; product decisions
 
-As founder and product owner, I shape the product's purpose, requirements, work experience and technical acceptance criteria. My work combines systems design, AI-assisted implementation contributions, review and validation.
+As founder and product owner, I define the product thesis, authority model, information hierarchy, and acceptance criteria. My work combines systems design, direct implementation contributions, coordination of AI-assisted development, and independent review of behavioral evidence.
+
+Key product decisions reflected in the public interface:
+
+- **Authority separation:** Team membership is modeled as an explicit read-only composition and never grants implicit execution authority.
+- **Honest observability:** Roadmap node counts are surfaced as declared states rather than fabricated completion percentages.
+- **Local-first framing:** Application state and workspace context are structured for deterministic inspection rather than opaque cloud-only logs.
 
 ## Engineering disciplines
 
-- Desktop product development with an emphasis on local-first work.
-- Information design for complex technical tasks and structured observations.
-- Human-centered AI assistance and explicit responsibility.
-- Test fixtures, interface evaluation and evidence-based product decisions.
+- Local-first desktop product development (Electron, Next.js, React, Drizzle/SQLite).
+- Information design for multi-agent coordination, provenance, and human review.
+- Execution isolation and sandboxed runtime boundaries.
+- Deterministic synthetic fixture design for UI and IPC boundary verification.
 
-## Selected public evidence
+## Validation &amp; demonstrated outcome
 
-The public portfolio contains a real Electron conversation view and real renderer views for structured progress and team composition. The latter use synthetic interface-boundary fixtures. These demonstrate interface design and representation of information, not live model execution or certification of security controls.
+Verification relies on automated regression checks, window-isolation and worktree-lease E2E tests, and deterministic renderer checks against synthetic IPC boundary fixtures. Public evidence demonstrates real Electron conversation, agent-team composition, and read-only progress interfaces without live model execution or security-control certification.
 
-[View selected application evidence](../README.md#riland-sapiens).
+[View selected Sapiens evidence](../README.md#riland-sapiens--governed-ai-work--local-first-desktop).
 
 ## Current stage
 
-Private product development. The public case study deliberately describes the problem and disciplines without disclosing proprietary workflows, architecture, internal controls or operational data.
+Private product development. Proprietary workflows, internal orchestration rules, and operational data remain private under disclosure controls.

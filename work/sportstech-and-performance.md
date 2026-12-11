@@ -2,29 +2,33 @@
 
 [← Portfolio](../README.md)
 
-## Problem
+## Problem &amp; complexity
 
-Combat-sport coaching combines athlete information, physical assessment, training organization, performance monitoring and preparation for competition. RPS is a domain-specific product developed to make those activities more coherent and useful for coaches.
+Combat-sport coaching combines athlete readiness monitoring, pain and energy tracking, physical assessments, strength programming, and fight-camp weight management. Generic fitness trackers fail because they lack combat-sport context (fight-week timelines, category targets, asymmetric load/injury signals) and blur coaching support with clinical claims.
 
-## My contribution
+## Owner contribution &amp; product decisions
 
-I bring experience in combat-sport physical preparation, calisthenics coaching and university studies in kinesiology to product requirements and development. I lead the product direction, shape the domain-specific workflows, contribute to implementation and review the results of technical validation.
+Drawing on university studies in kinesiology, combat-sport physical preparation, and calisthenics coaching, I lead product direction, define domain models and calculations, contribute to implementation, and enforce browser and accessibility QA.
+
+Key product decisions:
+
+- **Coach-led decision support:** Surfacing active athlete alerts (pain/energy thresholds) and upcoming fight-camp timelines in one operational summary.
+- **Explicit safety boundaries:** Framing weight-projection metrics as illustrative planning tools rather than clinical clearance or medical advice.
+- **Responsive field usability:** Designing both desktop planning views and mobile check-in/alert views for gym and ringside contexts.
 
 ## Engineering disciplines
 
-- Translating exercise-science requirements into usable software.
-- Responsive application interfaces and structured athlete information.
-- Physical assessment calculations, training organization and performance monitoring.
-- Browser-based testing, accessibility checks and synthetic-data validation.
+- Domain modeling of sports-science workflows into Next.js, React, TypeScript, and Supabase.
+- Responsive UI engineering across desktop and mobile viewports.
+- 3D anatomical/injury visualization tooling (`three`, `@react-three/fiber`) and asset optimization.
+- Automated Vitest regression suites, Playwright module QA, and `axe-core` accessibility audits.
 
-## Selected public evidence
+## Validation &amp; demonstrated outcome
 
-The portfolio includes desktop and mobile coach views, assessment history, an assessment form with an illustrative strength calculation, and fight-camp planning with synthetic weight-projection information.
+Validated across desktop and mobile viewports using synthetic athlete fixtures, Playwright E2E checks, typechecking, security checks, and accessibility contrast audits. Public evidence demonstrates the coach dashboard, fight-camp weight projection, assessment workflows, and mobile responsiveness.
 
-[View selected RPS interface evidence](../README.md#riland-performance-system).
-
-These images are from isolated test environments. They demonstrate product interfaces, not clinical effectiveness, medical clearance or the safety of an individual weight-management plan.
+[View selected RPS evidence](../README.md#riland-performance-system--combat-sport-coaching--sportstech).
 
 ## Current stage
 
-Versioned product development. The associated research initiative is separate and remains in research design and synthetic-data experimentation; this case study does not claim published scientific results.
+Versioned product development (`v0.62`). The associated **RPS Lab** research initiative remains separate in research design and synthetic-data experimentation; no published human-study results are claimed.
