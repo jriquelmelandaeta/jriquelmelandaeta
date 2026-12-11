@@ -60,13 +60,10 @@ A performance product for combat sports, bringing athlete profiles, physical ass
 <p align="center"><sub>Coach workspace · local interface capture with synthetic fixture data.</sub></p>
 
 <details>
-<summary>View fight-camp planning, performance reports, assessment, and responsive captures</summary>
+<summary>View fight-camp planning, assessment, and responsive captures</summary>
 
-<p align="center"><img src="assets/showcase/rps/camp-weight-projection-desktop.png" alt="Riland Performance System fight camp planning and weight projection chart with synthetic fixture data" width="100%"></p>
+<p align="center"><img src="assets/showcase/rps/camp-weight-projection-desktop.png" alt="Riland Performance System fight camp planning and weight projection summary with synthetic fixture data" width="100%"></p>
 <p align="center"><sub>Fight-camp periodization &amp; weight-cut safety projection · synthetic fixture data.</sub></p>
-
-<p align="center"><img src="assets/showcase/rps/performance-reports-desktop.png" alt="Riland Performance System longitudinal performance and weekly load report with synthetic fixture data" width="100%"></p>
-<p align="center"><sub>Longitudinal performance &amp; weekly load analytics · synthetic fixture data.</sub></p>
 
 <p align="center"><img src="assets/showcase/rps/assessment-form-desktop.png" alt="Riland Performance System assessment form with synthetic input and calculated estimate" width="100%"></p>
 <p align="center"><sub>Assessment workflow · synthetic fixture input.</sub></p>
