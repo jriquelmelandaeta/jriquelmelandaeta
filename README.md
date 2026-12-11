@@ -52,6 +52,28 @@ A software product designed around coach-led performance workflows in combat spo
 
 *Focus: web applications, performance management and applied exercise science. Stage: versioned product development.*
 
+#### Selected interface evidence
+
+Captured from a local build of the versioned RPS application using isolated Playwright QA fixtures. All names, dates and performance values shown are fictional. No client, athlete or production records were accessed, and no new assessment was saved. These images show the rendered interface and browser-tested list, form and detail navigation; they do not evidence production hosting or live backend integration.
+
+**Coach workspace** — Operational overview and responsive coach view.
+
+![Desktop RPS coach workspace with synthetic fixture data](assets/showcase/rps/dashboard-desktop.png)
+
+![Mobile RPS coach workspace with synthetic fixture data](assets/showcase/rps/dashboard-mobile.png)
+
+**Assessment history** — Summary counts, filters and example records.
+
+![Desktop RPS assessment history with synthetic records](assets/showcase/rps/evaluations-list-desktop.png)
+
+![Mobile RPS assessment overview with synthetic records](assets/showcase/rps/evaluations-list-mobile.png)
+
+**Assessment flow** — Draft calculation and result history, using separate synthetic fixtures.
+
+![Desktop RPS assessment form with a synthetic 135 kg by 5 repetition input and calculated estimate](assets/showcase/rps/assessment-form-desktop.png)
+
+![Desktop RPS assessment result and exercise history using synthetic records](assets/showcase/rps/assessment-result-desktop.png)
+
 **RPS Lab — Applied performance research**
 
 An independent research initiative exploring reproducible, longitudinal approaches to understanding combat-sport performance.
