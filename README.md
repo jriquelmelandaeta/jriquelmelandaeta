@@ -1,157 +1,117 @@
-# Joaquín Iván Riquelme Landaeta
+<p align="center">
+  <img src="assets/profile-hero.svg" alt="Riland editorial banner: building technology for complex human work across applied AI, SportsTech, product engineering, and research." width="100%">
+</p>
 
-**Founder of Riland | Applied AI · Intelligent Automation · Technology R&D**
+<h1 align="center">Joaquín Iván Riquelme Landaeta</h1>
 
-I build technology initiatives and digital products at the intersection of applied AI, software engineering and multidisciplinary research. My work spans product direction, systems design, implementation contributions and technical validation.
+<p align="center"><strong>Founder, Riland · Applied AI · Product Engineering · R&amp;D</strong></p>
 
-My university background in Kinesiology and international professional experience in the United States inform my interest in human-centered technology and evidence-informed problem solving. Based in Temuco, Chile.
+<p align="center">I build technology initiatives and digital products for complex, human-centered work. My background in kinesiology and performance science informs an evidence-led approach to software, product decisions, and research.</p>
 
-[LinkedIn](https://www.linkedin.com/in/jriqland/) · Open to remote roles, product contracts and research collaborations.
+<p align="center">
+  <a href="https://www.linkedin.com/in/jriqland/">Connect on LinkedIn</a>
+  &nbsp;·&nbsp; <a href="#featured-work">Explore featured work</a>
+  &nbsp;·&nbsp; <a href="#collaboration">Collaboration</a>
+</p>
 
-## Selected work
+<p align="center"><sub>Temuco, Chile · Open to remote opportunities worldwide</sub></p>
 
-### Riland Sapiens — AI systems and developer workflows
+---
 
-<p><img src="assets/brand/sapiens.png" alt="Riland Sapiens product emblem" width="420"></p>
+## Featured work
 
-A local-first desktop environment exploring AI-assisted development, work coordination and execution governance. It is designed for complex technical work where people need context, oversight and clear decision points.
+A connected body of work across AI systems, SportsTech, developer tooling, and applied research.
 
-**Product interface — conversation workspace**
+### Riland Sapiens
 
-![Riland Sapiens conversation interface showing a synthetic astronomy exchange](assets/showcase/sapiens/conversation-synthetic.png)
+<p><img src="assets/brand/sapiens.png" alt="Official Riland Sapiens product emblem" width="128"></p>
 
-*Real Electron application view with a synthetic, deterministic test exchange.*
+**AI systems · work coordination · governed workflows**
+
+A local-first desktop workspace for complex technical work. Sapiens explores how project context, AI-assisted coordination, human review, and clear decision points can work together.
+
+**Stage:** Product development · Electron interface evidence.
+
+<p align="center"><img src="assets/showcase/sapiens/conversation-synthetic.png" alt="Riland Sapiens Electron conversation workspace displaying a synthetic astronomy exchange" width="100%"></p>
+<p align="center"><sub>Real application interface · deterministic synthetic conversation.</sub></p>
+
+### Riland Performance System
+
+<p><img src="assets/brand/rps.png" alt="Official Riland Performance System application mark" width="104"></p>
+
+**SportsTech · athlete assessments · coach-led development**
+
+A performance product for combat sports, bringing athlete profiles, physical assessments, training plans, and progress monitoring into a coach-led workflow.
+
+**Stage:** Product development · coach and assessment interface evidence.
+
+<p align="center"><img src="assets/showcase/rps/dashboard-desktop.png" alt="Riland Performance System coach dashboard with synthetic athlete fixture data" width="100%"></p>
+<p align="center"><sub>Coach workspace · local interface capture with synthetic fixture data.</sub></p>
 
 <details>
-<summary>Capability overview and evidence context</summary>
+<summary>View assessment and responsive interface captures</summary>
 
-![Abstract map of Riland Sapiens themes: work context, AI-assisted coordination, human review and governed workflows](assets/showcase/sapiens/capability-map.svg)
+<p align="center"><img src="assets/showcase/rps/assessment-form-desktop.png" alt="Riland Performance System assessment form with synthetic input and calculated estimate" width="100%"></p>
+<p align="center"><sub>Assessment workflow · synthetic fixture input.</sub></p>
 
-The diagram is conceptual. The interface capture demonstrates the conversation surface, not live model inference or autonomous execution.
+<p align="center"><img src="assets/showcase/rps/assessment-result-desktop.png" alt="Riland Performance System assessment result and exercise history using synthetic records" width="100%"></p>
+
+<p align="center"><img src="assets/showcase/rps/evaluations-list-desktop.png" alt="Riland Performance System desktop assessment history with synthetic records" width="100%"></p>
+
+<p align="center"><img src="assets/showcase/rps/dashboard-mobile.png" alt="Responsive Riland Performance System coach dashboard with synthetic fixture data" width="340"></p>
+
+<p align="center"><img src="assets/showcase/rps/evaluations-list-mobile.png" alt="Responsive Riland Performance System assessment overview with synthetic records" width="340"></p>
 
 </details>
 
-### Riland Performance System — SportsTech
+### Riland SWDAI
 
-<p><img src="assets/brand/rps.png" alt="Riland Performance System application mark" width="150"></p>
+**Developer tooling · CLI workflows · multi-agent project support**
 
-A coach-led performance product for combat sports. It brings athlete profiles, physical assessments, training plans and performance monitoring into one development effort, informed by exercise science and the practical needs of coaching.
+A command-line and workspace tool for organizing project context and advancing multi-agent development workflows.
 
-**Coach workspace and assessment flow · synthetic fixture data.**
+**Stage:** Tooling development · concept visual.
 
-![Desktop RPS coach workspace with synthetic fixture data](assets/showcase/rps/dashboard-desktop.png)
+<p align="center"><img src="assets/showcase/swdai/workspace-concept.svg" alt="Conceptual illustration of a command-line workspace organizing project context, collaborative work, and reviewed outcomes" width="100%"></p>
+<p align="center"><sub>Workspace concept · illustration, not a terminal capture.</sub></p>
 
-![Desktop RPS assessment form with synthetic input and calculated estimate](assets/showcase/rps/assessment-form-desktop.png)
-
-<details>
-<summary>Four additional RPS interface captures and capability overview</summary>
-
-**Assessment history**
-
-![Desktop RPS assessment history with synthetic records](assets/showcase/rps/evaluations-list-desktop.png)
-
-**Responsive coach workspace**
-
-![Mobile RPS coach workspace with synthetic fixture data](assets/showcase/rps/dashboard-mobile.png)
-
-**Responsive assessment history**
-
-![Mobile RPS assessment overview with synthetic records](assets/showcase/rps/evaluations-list-mobile.png)
-
-**Assessment result**
-
-![Desktop RPS assessment result and exercise history using synthetic records](assets/showcase/rps/assessment-result-desktop.png)
-
-**Capability overview — conceptual illustration**
-
-![Abstract RPS capability map for anatomy exploration, assessment, planning and performance monitoring](assets/showcase/rps/capability-map.svg)
-
-</details>
-
-### Riland SWDAI — CLI and multi-agent workspace
-
-A native command-line and workspace tool for organizing and advancing multi-agent project workflows.
-
-**Workspace concept · abstract illustration, not a terminal capture.**
-
-![Abstract illustration of a command-line workspace organizing project context, collaborative work and reviewed outcomes](assets/showcase/swdai/workspace-concept.svg)
-
-### Research and development
-
-Riland projects span research, concepts, prototypes, implementation and products. Each initiative has its own purpose and stage.
-
-- **RPS Lab — Applied performance research.** Research design for reproducible, longitudinal approaches to combat-sport performance questions.
-- **Riland Labs — Technical exploration.** A conceptual initiative for exploring technical approaches and informing future projects.
-- **Riland Education — Knowledge and learning.** Pre-product exploration of evidence-based learning experiences.
-
-![Overview of Riland's distinct technology, product, research and learning initiatives](assets/riland-ecosystem.svg)
-
-<details>
-<summary>Research and product development stages</summary>
-
-![Illustrative research and product stages from questions and methods through concepts, prototypes and implementation](assets/research-pathway.svg)
-
-</details>
+---
 
 ## Engineering capabilities
 
-My work covers the product development cycle: framing a problem, shaping a useful workflow, guiding implementation and reviewing whether the result meets its goals.
+I work across problem framing, product direction, systems design, implementation, and technical validation.
 
-| Area | Practical focus |
-| --- | --- |
-| AI-enabled systems | Agent-assisted workflows, task coordination, evaluation and human review |
-| Application development | Desktop and web applications, user interfaces, structured data and local-first design |
-| Workflow design | Turning operational needs into usable software and repeatable processes |
-| Quality and reliability | Regression and end-to-end validation, accessibility, privacy and release readiness |
-| Applied research | Research design, synthetic-data experiments and evidence-based decision support |
-| Product direction | Requirements, prioritization, technical planning and iterative development |
+- **AI and workflow systems** — AI-assisted coordination, human review, and clear execution boundaries.
+- **Product engineering** — desktop and web applications, usable interfaces, structured data, and local-first workflows.
+- **Quality and reliability** — regression and end-to-end validation, accessibility, privacy, and release readiness.
+- **Applied research** — research design, synthetic-data experiments, and evidence-informed decisions.
 
-## Technical environment
+<sub>Technology across project work: TypeScript · JavaScript · Node.js · React · Next.js · Electron · SQLite · PostgreSQL · Supabase · GitHub Actions · Vercel</sub>
 
-Technologies and practices used across project work:
+## Riland ecosystem & research
 
-| Area | Examples |
-| --- | --- |
-| AI and intelligent systems | LLM integrations, AI agents and agent-assisted development |
-| Software | TypeScript, JavaScript, Node.js, React, Next.js and Electron |
-| Data | SQLite, PostgreSQL, Supabase and Drizzle ORM |
-| Infrastructure and delivery | Git, GitHub Actions and Vercel |
-| Quality and security | Vitest, Playwright, build and type checks, accessibility, authorization and security validation |
-| R&D | Research design, synthetic-data experiments and evidence-based decision support |
+Riland brings together distinct product, tooling, research, and learning initiatives at different stages.
+
+- **RPS Lab** — research design for reproducible, longitudinal questions in combat-sport performance.
+- **Riland Labs** — technical exploration that informs future projects.
+- **Riland Education** — early exploration of evidence-based learning experiences.
+
+<p align="center"><img src="assets/riland-ecosystem.svg" alt="Conceptual map of distinct Riland technology, product, research, and learning initiatives" width="100%"></p>
+<p align="center"><sub>Conceptual ecosystem overview · initiatives have distinct goals and stages.</sub></p>
 
 ## Collaboration
 
-I welcome conversations about:
+Open to remote roles, product and implementation work, technical partnerships, and research collaborations in applied AI, product engineering, intelligent automation, and performance science.
 
-- Remote roles in applied AI, intelligent automation, product engineering and technology R&D.
-- Digital product development and implementation contracts.
-- Research collaboration in multi-agent systems, software quality and applied performance science.
-- Technical partnerships with developers, researchers and businesses.
-
-For opportunities and project discussions, [connect on LinkedIn](https://www.linkedin.com/in/jriqland/).
-
----
+**Building something useful? [Let’s connect on LinkedIn.](https://www.linkedin.com/in/jriqland/)**
 
 <details>
 <summary>Resumen en español</summary>
 
-Soy fundador de Riland, una iniciativa tecnológica enfocada en inteligencia artificial aplicada, automatización, desarrollo de productos e investigación multidisciplinaria. Mi trabajo combina dirección de producto, diseño de sistemas, contribuciones de implementación y validación técnica.
+Soy fundador de Riland. Desarrollo iniciativas tecnológicas y productos digitales que conectan inteligencia artificial aplicada, ingeniería de producto e investigación. Mi formación en Kinesiología y ciencias del rendimiento aporta una mirada centrada en las personas y en la evidencia.
 
-Mi formación universitaria en Kinesiología y experiencia profesional internacional orientan mi interés por la tecnología centrada en las personas y las decisiones basadas en evidencia. Vivo en Temuco, Chile.
+Estoy abierto a oportunidades remotas, proyectos de producto, colaboraciones técnicas e investigación.
 
-Estoy abierto a oportunidades profesionales remotas, contratos de desarrollo de productos y colaboraciones de investigación.
-
-[Contacto profesional en LinkedIn](https://www.linkedin.com/in/jriqland/).
-
-</details>
-
-<details>
-<summary>Evidence provenance and disclosure</summary>
-
-- Product emblems are existing application assets, not newly designed logos. Nonessential PNG metadata has been removed.
-- The Sapiens conversation capture is an existing real application view from an isolated deterministic test fixture. Its prompt and response are synthetic.
-- The six RPS interface captures are preserved. They show local interface renders with synthetic fixture data.
-- The Sapiens, SWDAI, RPS capability and research-stage illustrations are original abstract diagrams. They are not functional UI, CLI output, product screenshots or scientific results.
-- No provider calls, productive missions, athlete records, private credentials or internal execution details are represented.
+[Conversemos por LinkedIn](https://www.linkedin.com/in/jriqland/).
 
 </details>

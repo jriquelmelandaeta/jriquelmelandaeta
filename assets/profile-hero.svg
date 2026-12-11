@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Riland — technology, product, research</title>
+  <desc id="desc">Editorial banner about building technology for complex human work.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/>
+      <stop offset="1" stop-color="#121d2b"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#69d6c2"/>
+      <stop offset="1" stop-color="#97d6e5"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#b7c9dc" stroke-opacity=".055" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="360" rx="8" fill="url(#background)"/>
+  <rect x="0" y="0" width="1200" height="360" rx="8" fill="url(#grid)"/>
+  <rect x="0" y="0" width="7" height="360" rx="3" fill="url(#accent)"/>
+  <path d="M72 70H1128" stroke="#d7e4f0" stroke-opacity=".16"/>
+  <text x="74" y="54" fill="#aab8c7" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="600" letter-spacing="2.8">RILAND  /  TECHNOLOGY · PRODUCT · RESEARCH</text>
+  <text x="72" y="171" fill="#f3f6fa" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="66" font-weight="600" letter-spacing="-2.2">Building technology</text>
+  <text x="72" y="247" fill="#f3f6fa" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="66" font-weight="600" letter-spacing="-2.2">for complex human work.</text>
+  <path d="M74 292H1128" stroke="#d7e4f0" stroke-opacity=".16"/>
+  <rect x="74" y="313" width="34" height="3" rx="1.5" fill="url(#accent)"/>
+  <text x="122" y="321" fill="#c0ccd8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="500" letter-spacing="1.8">APPLIED AI  /  SPORTSTECH  /  PRODUCT ENGINEERING</text>
+  <text x="1126" y="321" text-anchor="end" fill="#8291a1" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" letter-spacing="1.4">TEMUCO · CHILE</text>
+</svg>
