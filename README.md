@@ -2,19 +2,24 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/editorial/hero-dark.png">
     <source media="(prefers-color-scheme: light)" srcset="assets/editorial/hero-light.png">
-    <img alt="Joaquín Iván Riquelme Landaeta — Riland Founder Engineering Portfolio" src="assets/editorial/hero-light.png" width="100%">
+    <img alt="Joaquín Iván Riquelme Landaeta — Founder · Technology Development · Applied Research" src="assets/editorial/hero-light.png" width="100%">
   </picture>
 </p>
 
-<p align="center">
+# Joaquín Iván Riquelme Landaeta
+
+**Founder · Technology Development · Applied Research**
+
+<p>
   <a href="#selected-products">Selected Products</a> ·
   <a href="#native-engineering--computing-environments">Native &amp; OS Engineering</a> ·
-  <a href="#portfolio--research-architecture">Portfolio &amp; R&amp;D</a> ·
-  <a href="#founder-identity">Founder Identity</a> ·
+  <a href="#technology--research-architecture">Architecture &amp; R&amp;D</a> ·
   <a href="https://www.linkedin.com/in/jriqland/">LinkedIn</a>
 </p>
 
-I am **Joaquín Iván Riquelme Landaeta**, founder of **Riland**. I design and build software products, native developer tooling, and applied research systems for complex work—combining product direction, systems design, implementation contributions, AI-assisted engineering, and evidence-led validation.
+I build software products, native developer tooling, and applied research systems—combining **applied AI**, **local-first desktop and CLI software**, **Linux and multi-OS environments**, and **human performance science**.
+
+My engineering approach is shaped by a multidisciplinary background: **university studies in Kinesiology** (in progress), **combat-sport physical preparation and calisthenics coaching**, and **international professional experience as a snowsports instructor in the United States**. Across projects, I lead product direction, systems design, and acceptance criteria while combining direct implementation, AI-assisted development, agent coordination, and evidence-led validation.
 
 ---
 
@@ -22,25 +27,25 @@ I am **Joaquín Iván Riquelme Landaeta**, founder of **Riland**. I design and b
 
 ### Riland Sapiens — Governed AI Work &amp; Local-First Desktop
 
-AI-assisted technical work breaks down when context, authority, and verification blur together. **Sapiens** is a local-first Electron desktop application built to keep multi-agent work reviewable, bounded, and accountable. I lead product direction, information architecture, acceptance criteria, and validation design.
+- **Problem:** AI-assisted engineering breaks down when context drifts, agent roles blur, and reported progress diverges from verified state.
+- **Technological Value:** A local-first Electron desktop environment that enforces explicit authority boundaries, read-only progress observability, and deterministic workspace isolation.
+- **Owner Contribution:** Product thesis, authority model, information architecture, acceptance criteria, direct implementation contributions, and review of behavioral evidence.
+- **Competencies:** Electron · Next.js · React · TypeScript · Drizzle/SQLite · multi-agent governance · sandboxed execution boundaries.
+- **Stage:** Private product development · [Read the engineering case study](work/intelligent-work-systems.md).
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/editorial/sapiens-showcase-dark.png">
     <source media="(prefers-color-scheme: light)" srcset="assets/editorial/sapiens-showcase-light.png">
-    <img alt="Riland Sapiens — Agent Teams authority boundaries and read-only progress observability" src="assets/editorial/sapiens-showcase-light.png" width="100%">
+    <img alt="Riland Sapiens — Team authority boundaries and read-only progress observability" src="assets/editorial/sapiens-showcase-light.png" width="100%">
   </picture>
 </p>
-
-- **Differentiation:** Explicit team membership without implicit execution authority; read-only progress observability where node counts never fabricate completion percentages.
-- **Engineering &amp; Validation:** Electron + Next.js + React + Drizzle/SQLite + sandboxed execution boundaries, verified through E2E window-isolation, cgroup/worktree hygiene, and deterministic synthetic IPC fixture checks.
-- **Stage:** Private product development · [Read the engineering case study](work/intelligent-work-systems.md).
 
 <details>
 <summary>Additional Sapiens capture (isolated Electron conversation workspace)</summary>
 
 <p align="center"><img src="assets/showcase/sapiens/conversation-synthetic.png" alt="Riland Sapiens Electron conversation workspace displaying a synthetic astronomy exchange" width="100%"></p>
-<p align="center"><sub>Real application interface · deterministic synthetic conversation fixture · no live model execution.</sub></p>
+<p align="center"><sub>Real application interface rendered with deterministic synthetic fixtures and no live model calls.</sub></p>
 
 </details>
 
@@ -48,27 +53,26 @@ AI-assisted technical work breaks down when context, authority, and verification
 
 ### Riland Performance System — Combat-Sport Coaching &amp; SportsTech
 
-**RPS** translates combat-sport coaching and physical preparation into a responsive software product: athlete readiness alerts, physical assessments, longitudinal monitoring, and fight-camp planning. I define domain workflows from my background in kinesiology and combat-sport conditioning, contribute to implementation, and enforce automated QA.
+- **Problem:** Generic fitness trackers lack combat-sport context—fight-week timelines, readiness alerts, and asymmetric load/injury signals—or blur coaching support with clinical claims.
+- **Technological Value:** Responsive coaching workspace uniting athlete readiness alerts, physical assessments, longitudinal tracking, and 3D anatomical/injury visualization tooling within strict non-clinical boundaries.
+- **Owner Contribution:** Domain workflow modeling (from kinesiology and combat-sport conditioning), product direction, implementation contributions, and automated browser/accessibility QA.
+- **Competencies:** Next.js · React · TypeScript · Supabase · Three.js (`@react-three/fiber`) · Vitest · Playwright · `axe-core`.
+- **Stage:** Versioned product development (`v0.62`) · [Read the engineering case study](work/sportstech-and-performance.md).
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/editorial/rps-showcase-dark.png">
     <source media="(prefers-color-scheme: light)" srcset="assets/editorial/rps-showcase-light.png">
-    <img alt="Riland Performance System — Desktop coach workspace, fight-camp weight projection, and mobile view" src="assets/editorial/rps-showcase-light.png" width="100%">
+    <img alt="Riland Performance System — Coach readiness dashboard, physical assessment output, and mobile view" src="assets/editorial/rps-showcase-light.png" width="100%">
   </picture>
 </p>
 
-- **Differentiation:** Domain-specific coaching workflows (pain/energy alerts, fight-week timelines, illustrative weight projections) paired with 3D anatomical/injury visualization tooling and strict non-clinical boundaries.
-- **Engineering &amp; Validation:** Next.js + React + TypeScript + Supabase + Three.js (`@react-three/fiber`), validated across desktop and mobile viewports with Vitest, Playwright E2E modules, and `axe-core` accessibility audits.
-- **Stage:** Versioned product development (`v0.62`) · [Read the engineering case study](work/sportstech-and-performance.md).
-
 <details>
-<summary>Additional RPS captures (assessment workflows, history, and responsive mobile views)</summary>
+<summary>Additional RPS captures (assessment workflows, history, and responsive mobile view)</summary>
 
-<p align="center"><img src="assets/showcase/rps/assessment-form-desktop.png" alt="Riland Performance System assessment form with synthetic input and calculated estimate" width="100%"></p>
-<p align="center"><sub>Assessment workflow · synthetic fixture input.</sub></p>
+<p align="center"><img src="assets/showcase/rps/assessment-form-desktop.png" alt="Riland Performance System assessment form with synthetic input" width="100%"></p>
+<p align="center"><sub>Assessment workflow rendered with synthetic athlete fixtures.</sub></p>
 
-<p align="center"><img src="assets/showcase/rps/assessment-result-desktop.png" alt="Riland Performance System assessment result and exercise history using synthetic records" width="100%"></p>
 <p align="center"><img src="assets/showcase/rps/evaluations-list-desktop.png" alt="Riland Performance System desktop assessment history with synthetic records" width="100%"></p>
 <p align="center"><img src="assets/showcase/rps/evaluations-list-mobile.png" alt="Responsive Riland Performance System assessment overview with synthetic records" width="340"></p>
 
@@ -78,56 +82,56 @@ AI-assisted technical work breaks down when context, authority, and verification
 
 ## Native Engineering &amp; Computing Environments
 
-My engineering practice extends beyond browser applications into native tooling, operating-system administration, and isolated verification environments. I select or build the computing environment that fits the problem—desktop, terminal, containerized, or headless.
+Beyond conventional web applications, my work centers on **native tooling, shell automation, operating-system administration, and isolated verification environments**:
+
+- **Riland SWDAI (Shell-Native Tooling):** Custom CLI and workspace runtime for organizing concurrent development sessions, PTY/lane isolation, and relocatable source execution across desktop and remote surfaces. [Read the native tooling case study](work/native-tooling-and-engineering.md).
+- **Linux &amp; Multi-OS Practice:** Modular provisioning scripts, desktop/GPU tuning, pre-change backup snapshots, and explicit rollback paths across specialized computing environments.
+- **Containers, Isolation &amp; Quality Engineering:** Dockerized workflows, Git worktree hygiene, cgroup/sandbox boundaries, and headless Chromium visual QA—kept local-first and reversible.
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/editorial/native-environments-dark.png">
     <source media="(prefers-color-scheme: light)" srcset="assets/editorial/native-environments-light.png">
-    <img alt="Native Engineering and Computing Environments — synthetic CLI session and capability matrix" src="assets/editorial/native-environments-light.png" width="100%">
+    <img alt="Native Engineering and Computing Environments — Verified isolated SWDAI test suite execution and OS capabilities" src="assets/editorial/native-environments-light.png" width="100%">
   </picture>
 </p>
 
-- **Riland SWDAI (Shell-Native Tooling):** Independent CLI and workspace environment for organizing multi-project development, lane isolation, and automated validation across PC and mobile surfaces. [Read the native tooling case study](work/native-tooling-and-engineering.md).
-- **Linux &amp; OS Administration:** Reproducible system setup, GPU/desktop tuning, modular provisioning scripts, pre-change backup snapshots, and verified rollback paths.
-- **Verification &amp; Isolation:** Git worktree hygiene, Docker containers, cgroup/sandbox boundaries, and sandboxed headless Chromium QA—distinguishing observed test evidence from reported progress.
+<p align="center"><sub>Left: verbatim output from isolated temporary-sandbox SWDAI test scripts verifying relocatable execution, concurrent PTY isolation, and read-only contract checks.</sub></p>
 
 ---
 
-## Portfolio &amp; Research Architecture
+## Technology &amp; Research Architecture
 
-Riland encompasses distinct software products, native tools, and research initiatives—each maintained with explicit scope and maturity rather than conflating prototypes with production systems.
+Each product, prototype, and research track under **Riland** is maintained with explicit maturity boundaries rather than presenting early concepts as finished systems:
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/editorial/ecosystem-dark.png">
     <source media="(prefers-color-scheme: light)" srcset="assets/editorial/ecosystem-light.png">
-    <img alt="Riland Portfolio and Research Architecture — Intelligent Systems, Domain Products, Applied Research" src="assets/editorial/ecosystem-light.png" width="100%">
+    <img alt="Riland Technology and Research Architecture — Intelligent Systems, Domain Software, Applied R&D" src="assets/editorial/ecosystem-light.png" width="100%">
   </picture>
 </p>
 
-- **Beyond the flagship trio:** Operational SaaS exploration for AEC studios (**Riland Vitruvio**, Next.js 16 + Drizzle/SQLite + deny-default authorization prototype) and local-first workshop catalog tooling (**Crocheted by Jo**, PWA with IndexedDB/SQLite migrations and encrypted backup worker).
-- **Applied Research:** **RPS Lab** (longitudinal combat-sport performance research design bounded from production data), **Riland Labs** (technical R&amp;D), and **Riland Education** (evidence-based learning exploration).
-- **Core stack across projects:** TypeScript · JavaScript · Python · Node.js · React · Next.js · Electron · Shell/Bash · Linux · Docker · SQLite · PostgreSQL · Supabase · Drizzle ORM · Playwright · Vitest · GitHub Actions.
+- **Domain Prototypes:** Synthetic SaaS exploration for architecture, engineering, and construction (AEC) studio operations (Next.js + Drizzle/SQLite + deny-default authorization prototype) and a local-first offline workshop catalog PWA (IndexedDB/Dexie + backup worker).
+- **Applied R&amp;D (Conceptual / Synthetic):** **RPS Lab** (longitudinal combat-sport performance research design separated from production athlete data), **Riland Labs** (applied AI R&amp;D), and **Riland Education** (evidence-based learning exploration).
+- **Core Stack:** TypeScript · JavaScript · Python · Node.js · React · Next.js · Electron · Shell/Bash · Linux · Docker · SQLite · PostgreSQL · Supabase · Drizzle ORM · Playwright · Vitest · GitHub Actions.
 
 ---
 
-## Founder Identity
+## Collaboration
 
-I approach software through a multidisciplinary lens shaped outside pure computer science:
-
-- **Kinesiology &amp; Combat-Sport Conditioning:** University studies in kinesiology, physical preparation for combat sports, and calisthenics coaching inform how I model human-centered workflows, fatigue/load constraints, and decision-support tools.
-- **International Instruction:** Professional experience in the United States as a snowsports instructor strengthened clear communication under real-world constraints, structured progression, and ownership of outcomes.
-- **Systems Mindset:** Understand the human problem first, build the tool that fits the environment, validate it against evidence, and keep operational boundaries explicit.
-
-**Collaboration:** Open to international remote roles, technical leadership, implementation contracts, and applied research partnerships in **applied AI, product engineering, native developer tooling, quality engineering, and performance technology** from Temuco, Chile. [Connect on LinkedIn](https://www.linkedin.com/in/jriqland/).
+Open to international remote roles, technical leadership, implementation contracts, and applied research partnerships in **applied AI, product engineering, native developer tooling, quality engineering, and performance technology** from Temuco, Chile. [Connect on LinkedIn](https://www.linkedin.com/in/jriqland/).
 
 <details>
 <summary>Resumen en español</summary>
 
-Soy **Joaquín Iván Riquelme Landaeta**, fundador de **Riland**. Diseño y construyo productos de software, herramientas nativas de ingeniería y sistemas de investigación aplicada—combinando dirección de producto, diseño de sistemas, contribuciones a la implementación, desarrollo asistido por IA y validación basada en evidencia.
+Soy **Joaquín Iván Riquelme Landaeta**, fundador de **Riland**. Diseño y construyo productos de software, herramientas nativas de ingeniería y sistemas de investigación aplicada—combinando **IA aplicada**, **software local-first de escritorio y CLI**, **administración de entornos Linux** y **ciencias del rendimiento humano**.
 
-Mi trabajo abarca aplicaciones de escritorio (**Riland Sapiens**), herramientas nativas de línea de comandos y entornos Linux (**Riland SWDAI**, automatización reproducible y validación aislada), software especializado (**Riland Performance System**, prototipos como **Riland Vitruvio** y **Crocheted by Jo**) e investigación aplicada (**RPS Lab**). Mi formación en Kinesiología, preparación física en deportes de combate, calistenia y experiencia internacional como instructor de deportes de nieve en Estados Unidos guían un enfoque práctico y orientado a evidencia.
+Mi enfoque integra estudios universitarios de **Kinesiología** (en curso), preparación física en deportes de combate y calistenia, y experiencia internacional como instructor de deportes de nieve en Estados Unidos. Lidero dirección de producto, diseño de sistemas y criterios de validación, combinando implementación directa, desarrollo asistido por IA, coordinación de agentes y verificación basada en evidencia.
+
+- **Riland Sapiens:** Aplicación de escritorio Electron local-first para trabajo multi-agente gobernado y trazable ([caso de estudio](work/intelligent-work-systems.md)).
+- **Riland Performance System:** Software de entrenamiento y preparación física para deportes de combate (`v0.62`, [caso de estudio](work/sportstech-and-performance.md)).
+- **Riland SWDAI y práctica OS:** Herramientas CLI nativas, aislamiento de sesiones PTY/lanes, automatización Linux reversible y QA aislado ([caso de estudio](work/native-tooling-and-engineering.md)).
 
 [Contacto profesional en LinkedIn](https://www.linkedin.com/in/jriqland/).
 

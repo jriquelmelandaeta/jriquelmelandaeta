@@ -4,11 +4,11 @@
 
 ## Problem &amp; complexity
 
-AI-assisted software engineering breaks down as projects scale across multiple tasks, tools, and agents: context drifts, team roles become ambiguous, and reported progress can diverge from verified reality. The core challenge is designing a local-first desktop environment where human oversight, authority boundaries, and provenance remain explicit without overwhelming the operator.
+AI-assisted software engineering breaks down as projects scale across multiple tasks, tools, and agents: context drifts, team roles become ambiguous, and reported progress can diverge from verified reality. Designing a local-first desktop environment requires keeping human oversight, authority boundaries, and provenance explicit without overwhelming the operator.
 
 ## Owner contribution &amp; product decisions
 
-As founder and product owner, I define the product thesis, authority model, information hierarchy, and acceptance criteria. My work combines systems design, direct implementation contributions, coordination of AI-assisted development, and independent review of behavioral evidence.
+As founder and product owner, I define the product thesis, authority model, information hierarchy, and acceptance criteria. Delivery combines systems design, direct implementation contributions, AI-assisted engineering, agent coordination, and independent technical review of behavioral evidence.
 
 Key product decisions reflected in the public interface:
 
@@ -25,10 +25,10 @@ Key product decisions reflected in the public interface:
 
 ## Validation &amp; demonstrated outcome
 
-Verification relies on automated regression checks, window-isolation and worktree-lease E2E tests, and deterministic renderer checks against synthetic IPC boundary fixtures. Public evidence demonstrates real Electron conversation, agent-team composition, and read-only progress interfaces without live model execution or security-control certification.
+The repository includes automated regression suites, window-isolation and worktree-lease E2E tests, and deterministic renderer checks against synthetic IPC boundary fixtures. Publicly demonstrated behavior in this portfolio covers real Electron conversation, agent-team composition, and read-only progress interfaces rendered under synthetic fixtures without live model execution or external certification claims.
 
 [View selected Sapiens evidence](../README.md#riland-sapiens--governed-ai-work--local-first-desktop).
 
 ## Current stage
 
-Private product development. Proprietary workflows, internal orchestration rules, and operational data remain private under disclosure controls.
+Private product development. Proprietary workflows, internal orchestration rules, and operational data remain private.

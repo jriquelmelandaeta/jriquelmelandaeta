@@ -4,16 +4,16 @@
 
 ## Problem &amp; complexity
 
-Real engineering work extends beyond browser applications. Managing multiple concurrent projects, isolating experimental branches, administering Linux desktop/GPU environments, and running repeatable verification suites require tools that operate natively at the operating-system and shell level without cross-contaminating workspaces.
+Real engineering work extends beyond browser applications. Managing concurrent projects, isolating experimental branches, administering Linux desktop/GPU environments, and running repeatable verification suites require tools that operate natively at the operating-system and shell level without cross-contaminating workspaces.
 
 ## Owner contribution &amp; product decisions
 
-I define the operational requirements, design the workspace and lane isolation model, author and review shell/CLI automation, and validate environment behavior against real engineering workflows.
+I define the operational requirements, design the workspace and lane isolation model, author and review shell/CLI automation (combining direct scripting, AI-assisted implementation, and technical review), and validate environment behavior against real engineering workflows.
 
 Key engineering decisions:
 
 - **Workspace &amp; lane isolation:** Separating development sessions and repository worktrees so parallel tasks do not leak state.
-- **Reversible OS administration:** Structuring Linux system and driver adjustments with modular scripts, pre-change backup snapshots, baseline verification, and explicit rollback scripts.
+- **Reversible OS administration:** Structuring Linux system and driver adjustments with modular scripts, pre-change backup snapshots, baseline checks, and explicit rollback scripts.
 - **Environment-fit execution:** Selecting native desktop, terminal, containerized, or sandboxed headless-browser environments based on the verification need.
 
 ## Engineering disciplines
@@ -25,10 +25,16 @@ Key engineering decisions:
 
 ## Validation &amp; demonstrated outcome
 
-The private SWDAI project includes an operational shell runtime, interactive CLI, and automated validation scripts, complemented by reproducible Linux audit/rollback tooling. Public evidence uses an S0 synthetic session representation to demonstrate workflow discipline without exposing internal commands, machine identities, network topology, or operational configurations.
+The SWDAI repository maintains a shell runtime, interactive CLI, and isolated test scripts, complemented by modular Linux audit and rollback tooling. Demonstrated execution in an isolated temporary-sandbox test run verified three behaviors directly:
+
+- **Relocatable source identity (`test-m1a-relocatable.sh`):** Read-only status execution resolved repository source consistently from checkout, `/tmp`, and nested directories.
+- **Concurrent PTY/session isolation (`test-swdai-siblings.sh`):** Sibling sessions ran in distinct PTYs; terminating the first sibling left the second alive until its own input completed, with zero residual zombie processes.
+- **Core &amp; read-only contract (`test-r1a.sh`):** Source-level contract checks passed under isolated temporary fixtures.
+
+Internal commands, host details, network topology, and operational configurations remain excluded from public disclosure.
 
 [View Native &amp; OS Engineering section](../README.md#native-engineering--computing-environments).
 
 ## Current stage
 
-Active native tooling development and ongoing OS environment practice. No claim is made that every planned surface or integration is complete.
+Active native tooling development and ongoing OS environment practice. Not all planned desktop and remote surfaces are complete.
