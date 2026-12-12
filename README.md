@@ -29,7 +29,7 @@ My engineering approach is shaped by a multidisciplinary background: **universit
 
 - **Problem:** AI-assisted engineering breaks down when context drifts, agent roles blur, and reported progress diverges from verified state.
 - **Design Objective:** A local-first Electron desktop environment designed to keep agent authority boundaries, read-only progress observability, and workspace isolation explicit.
-- **Demonstrated in Public Evidence:** Real Electron captures rendered with synthetic fixtures showing read-only agent team composition, declared roadmap node counts, and an isolated conversation workspace without live model calls.
+- **Demonstrated in Public Evidence:** Interface demonstrations rendered with deterministic synthetic fixtures showing read-only agent team composition, declared roadmap node counts, and an isolated conversation workspace (historically reported Electron provenance for the conversation capture) without live model calls.
 - **Owner Contribution:** Product thesis, authority model, information architecture, acceptance criteria, direct implementation contributions, and review of behavioral evidence.
 - **Competencies:** Electron · Next.js · React · TypeScript · Drizzle/SQLite · multi-agent governance · sandboxed execution boundaries.
 - **Stage:** Private product development · [Read the engineering case study](work/intelligent-work-systems.md).
@@ -43,10 +43,10 @@ My engineering approach is shaped by a multidisciplinary background: **universit
 </p>
 
 <details>
-<summary>Additional Sapiens capture (isolated Electron conversation workspace)</summary>
+<summary>Additional Sapiens capture (isolated conversation workspace)</summary>
 
-<p align="center"><img src="assets/showcase/sapiens/conversation-synthetic.png" alt="Riland Sapiens Electron conversation workspace displaying a synthetic astronomy exchange" width="100%"></p>
-<p align="center"><sub>Real application interface rendered with deterministic synthetic fixtures and no live model calls.</sub></p>
+<p align="center"><img src="assets/showcase/sapiens/conversation-synthetic.png" alt="Riland Sapiens conversation workspace displaying a synthetic astronomy exchange" width="100%"></p>
+<p align="center"><sub>Conversation workspace interface demonstration (historically reported Electron provenance) rendered with deterministic synthetic fixtures and no live model calls.</sub></p>
 
 </details>
 
@@ -54,7 +54,7 @@ My engineering approach is shaped by a multidisciplinary background: **universit
 
 ### Riland Performance System — Combat-Sport Coaching &amp; SportsTech
 
-- **Problem:** Generic fitness trackers lack combat-sport context—fight-week timelines, readiness alerts, and asymmetric load/injury signals—or blur coaching support with clinical claims.
+- **Problem:** Combat-sport coaching workflows require fight-week timelines, readiness alerts, and asymmetric load/injury tracking that general consumer fitness software does not model as a unified coaching decision-support system.
 - **Technological Value:** Responsive coaching workspace uniting athlete readiness alerts, physical assessments, longitudinal tracking, and 3D anatomical/injury visualization tooling within non-clinical decision-support boundaries.
 - **Owner Contribution:** Domain workflow modeling (from kinesiology and combat-sport conditioning), product direction, implementation contributions, and automated browser/accessibility QA.
 - **Competencies:** Next.js · React · TypeScript · Supabase · Three.js (`@react-three/fiber`) · Vitest · Playwright · `axe-core`.
@@ -113,7 +113,7 @@ Each product, prototype, and research track under **Riland** is maintained with 
   </picture>
 </p>
 
-- **Domain Prototypes:** Synthetic SaaS exploration for architecture, engineering, and construction (AEC) studio operations (Next.js + Drizzle/SQLite + deny-default authorization prototype) and a local-first offline workshop catalog PWA (IndexedDB/Dexie + backup worker).
+- **Domain Prototypes:** Synthetic SaaS exploration for architecture, engineering, and construction (AEC) studio operations (Next.js + Drizzle/SQLite + deny-default authorization prototype).
 - **Applied R&amp;D (Conceptual / Synthetic):** **RPS Lab** (longitudinal combat-sport performance research design separated from production athlete data), **Riland Labs** (applied AI R&amp;D), and **Riland Education** (evidence-based learning exploration).
 - **Core Stack:** TypeScript · JavaScript · Python · Node.js · React · Next.js · Electron · Shell/Bash · Linux · Docker · SQLite · PostgreSQL · Supabase · Drizzle ORM · Playwright · Vitest · GitHub Actions.
 
