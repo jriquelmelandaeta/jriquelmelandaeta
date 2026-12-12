@@ -1,34 +1,34 @@
-# Engineering for human performance — Riland Performance System
+# Human Performance Technology — Riland Performance System
 
 [← Portfolio](../README.md)
 
-## Problem &amp; complexity
+## Problem
 
-Combat-sport coaching combines athlete readiness monitoring, pain and energy tracking, physical assessments, strength programming, and fight-camp planning. Generic fitness trackers lack combat-sport context (fight-week timelines, category targets, asymmetric load/injury signals) and often blur coaching support with clinical claims.
+Combat-sport coaching combines athlete readiness monitoring, pain and energy tracking, physical assessments, strength programming, and fight-camp planning. This creates a specific software design and sports-workflow problem: fight-week timelines, weight-category targets, and asymmetric load or injury signals must be surfaced as structured coaching decision support without blurring into clinical diagnosis.
 
-## Owner contribution &amp; product decisions
+## Engineering Challenge
 
-Drawing on university studies in kinesiology (in progress), combat-sport physical preparation, and calisthenics coaching, I lead product direction, define domain models and calculations, contribute directly to implementation alongside AI-assisted workflows, and enforce browser and accessibility QA.
+Modeling domain-specific sports-science workflows into a responsive web application requires clear separation between coach decision-support calculations and medical clearance, reliable desktop and ringside mobile usability, and automated verification across UI, accessibility, and calculation paths.
 
-Key product decisions:
+## Design Decision
 
-- **Coach-led decision support:** Surfacing active athlete alerts (pain/energy thresholds) and upcoming fight-camp timelines in one operational summary.
-- **Non-clinical boundaries:** Framing coaching metrics and planning views strictly as decision-support tools rather than clinical clearance or medical advice.
-- **Responsive field usability:** Designing both desktop planning views and mobile check-in/alert views for gym and ringside contexts.
+- **Operational readiness summary:** Aggregate active athlete pain/energy threshold alerts and upcoming fight-camp timelines in a unified coach workspace.
+- **Strict non-clinical boundaries:** Frame computed metrics (such as Brzycki 1RM estimates and load/pain flags) strictly as coaching decision-support tools rather than clinical advice.
+- **Dual-viewport workflow:** Build desktop planning and evaluation views alongside mobile check-in and assessment-history views for gym and ringside use.
+- **Reproducible development environment:** Maintain a Dev Container configuration alongside automated unit, E2E, and accessibility checks.
 
-## Engineering disciplines
+## Contribution
 
-- Domain modeling of sports-science workflows into Next.js, React, TypeScript, and Supabase.
-- Responsive UI engineering across desktop and mobile viewports.
-- 3D anatomical/injury visualization tooling (`three`, `@react-three/fiber`) and asset optimization.
-- Automated Vitest regression suites, Playwright module QA, and `axe-core` accessibility audits.
+Drawing on university studies in kinesiology (in progress) and practical experience in combat-sport physical preparation and calisthenics coaching, I lead product direction, model domain workflows and calculation rules, contribute directly to implementation alongside AI-assisted engineering, and enforce automated browser and accessibility QA.
 
-## Validation &amp; demonstrated outcome
+## Demonstrated Outcome
 
-The project maintains Vitest unit/regression suites, Playwright E2E checks, typechecking, and `axe-core` accessibility audits. Publicly demonstrated interfaces in this portfolio show the coach readiness dashboard, computed physical assessment output, assessment history, and responsive mobile views rendered with synthetic athlete fixtures.
+- **Implemented product (`v0.62`):** Next.js, React, TypeScript, and Supabase application with coach readiness dashboard, multi-step physical assessment form, Brzycki 1RM computation, exercise history, responsive mobile views, and 3D anatomical/injury visualization tooling (`three`, `@react-three/fiber`).
+- **Automated verification:** Maintains Vitest unit/regression suites, Playwright E2E checks, TypeScript typechecking, and `axe-core` accessibility audits.
+- **Publicly demonstrated interfaces:** Portfolio visuals present desktop and mobile views rendered with synthetic athlete fixtures (`Valentina Soto`, `Alex Rivera`).
 
-[View selected RPS evidence](../README.md#riland-performance-system--combat-sport-coaching--sportstech).
+[View RPS in the portfolio](../README.md#human-performance-technology--riland-performance-system)
 
-## Current stage
+## Current Stage
 
-Versioned product development (`v0.62`). The associated **RPS Lab** research initiative remains separate in conceptual research design and synthetic-data experimentation; no published human-study results are claimed.
+Versioned product development (`v0.62`). Related longitudinal sports-science research remains separated under synthetic/conceptual design; no human-subject clinical outcomes or commercial efficacy claims are made.

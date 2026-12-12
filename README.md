@@ -11,28 +11,38 @@
 **Founder · Technology Development · Applied Research**
 
 <p>
-  <a href="#selected-products">Selected Products</a> ·
-  <a href="#native-engineering--computing-environments">Native &amp; OS Engineering</a> ·
-  <a href="#technology--research-architecture">Architecture &amp; R&amp;D</a> ·
+  <a href="#selected-engineering-work">Selected Work</a> ·
+  <a href="#intelligent-systems--riland-sapiens">Sapiens</a> ·
+  <a href="#native-engineering--riland-swdai">SWDAI</a> ·
+  <a href="#human-performance-technology--riland-performance-system">RPS</a> ·
+  <a href="#systems-engineering--computing-environments">Systems &amp; OS</a> ·
+  <a href="#technology-to-project-evidence-map">Evidence Map</a> ·
   <a href="https://www.linkedin.com/in/jriqland/">LinkedIn</a>
 </p>
 
-I build software products, native developer tooling, and applied research systems—combining **applied AI**, **local-first desktop and CLI software**, **Linux and multi-OS environments**, and **human performance science**.
+I design and build software products, native developer tooling, and applied domain systems—combining **applied AI**, **local-first desktop and CLI software**, **Linux and Windows computing environments**, and **human performance science**.
 
-My engineering approach is shaped by a multidisciplinary background: **university studies in Kinesiology** (in progress), **combat-sport physical preparation and calisthenics coaching**, and **international professional experience as a snowsports instructor in the United States**. Across projects, I lead product direction, systems design, and acceptance criteria while combining direct implementation, AI-assisted development, agent coordination, and evidence-led validation.
+**Development Model:** Across these systems, I serve as founder, product owner, and systems architect—defining requirements, system invariants, authority boundaries, and acceptance criteria. Execution combines direct implementation, AI-assisted engineering, multi-agent coordination, and evidence-led verification against isolated runs and automated checks. Specific maturity boundaries and provenance limits are noted where material.
 
 ---
 
-## Selected Products
+## Selected Engineering Work
 
-### Riland Sapiens — Governed AI Work &amp; Local-First Desktop
+| System | Domain | Current Stage | Verified Scope | Case Study |
+| --- | --- | --- | --- | --- |
+| **Riland Sapiens** | Intelligent Systems / Multi-Agent Governance | Private product development | Local-first Electron/Next.js/SQLite architecture, regression &amp; worktree-lease E2E suites, synthetic-fixture UI demos | [intelligent-work-systems.md](work/intelligent-work-systems.md) |
+| **Riland SWDAI** | Native Engineering / CLI &amp; Session Runtime | Active tooling development | Relocatable shell CLI, PTY/lane isolation, zero zombie processes, runtime rollback, `3/3 PASS` sandbox runs | [native-tooling-and-engineering.md](work/native-tooling-and-engineering.md) |
+| **Riland Performance System** | Human Performance Technology / SportsTech | Versioned development (`v0.62`) | Next.js/Supabase coaching workspace, Brzycki 1RM &amp; readiness alerts, Three.js, Vitest/Playwright/`axe-core`, Dev Container | [sportstech-and-performance.md](work/sportstech-and-performance.md) |
 
-- **Problem:** AI-assisted engineering breaks down when context drifts, agent roles blur, and reported progress diverges from verified state.
-- **Design Objective:** A local-first Electron desktop environment designed to keep agent authority boundaries, read-only progress observability, and workspace isolation explicit.
-- **Demonstrated in Public Evidence:** Interface demonstrations rendered with deterministic synthetic fixtures showing read-only agent team composition, declared roadmap node counts, and an isolated conversation workspace (historically reported Electron provenance for the conversation capture) without live model calls.
-- **Owner Contribution:** Product thesis, authority model, information architecture, acceptance criteria, direct implementation contributions, and review of behavioral evidence.
-- **Competencies:** Electron · Next.js · React · TypeScript · Drizzle/SQLite · multi-agent governance · sandboxed execution boundaries.
-- **Stage:** Private product development · [Read the engineering case study](work/intelligent-work-systems.md).
+---
+
+## Intelligent Systems — Riland Sapiens
+
+- **Problem:** Multi-agent AI engineering breaks down when session context drifts, team membership implies unbounded execution authority, and reported progress diverges from verified repository state.
+- **Engineering Challenge &amp; Design Decision:** Keep human oversight, read-only team composition, and declared roadmap node counts (`COMPLETE`, `ACTIVE`, `VALIDATING`, `PLANNED`) explicit across the UI and IPC boundaries rather than fabricating completion percentages.
+- **Contribution:** Product thesis, authority model, information architecture, acceptance invariants, direct implementation contributions, and behavioral evidence review.
+- **Demonstrated Outcome:** Interface demonstrations rendered with deterministic synthetic fixtures and no live model calls (historically reported Electron provenance for the conversation workspace; team and progress views presented as synthetic-fixture interface demos). Backed by repository regression, window-isolation, and worktree-lease E2E suites.
+- **Stage:** Private product development · [Read case study](work/intelligent-work-systems.md).
 
 <p align="center">
   <picture>
@@ -52,13 +62,33 @@ My engineering approach is shaped by a multidisciplinary background: **universit
 
 ---
 
-### Riland Performance System — Combat-Sport Coaching &amp; SportsTech
+## Native Engineering — Riland SWDAI
 
-- **Problem:** Combat-sport coaching workflows require fight-week timelines, readiness alerts, and asymmetric load/injury tracking that general consumer fitness software does not model as a unified coaching decision-support system.
-- **Technological Value:** Responsive coaching workspace uniting athlete readiness alerts, physical assessments, longitudinal tracking, and 3D anatomical/injury visualization tooling within non-clinical decision-support boundaries.
-- **Owner Contribution:** Domain workflow modeling (from kinesiology and combat-sport conditioning), product direction, implementation contributions, and automated browser/accessibility QA.
-- **Competencies:** Next.js · React · TypeScript · Supabase · Three.js (`@react-three/fiber`) · Vitest · Playwright · `axe-core`.
-- **Stage:** Versioned product development (`v0.62`) · [Read the engineering case study](work/sportstech-and-performance.md).
+- **Problem:** Concurrent development sessions and experimental branches across shell and desktop workflows easily leak state, leave orphaned processes, or break when tools depend on a fixed working directory.
+- **Engineering Challenge &amp; Design Decision:** Build a shell-native CLI and workspace runtime with relocatable source resolution, distinct PTY/lane isolation, and explicit runtime rollback mechanisms.
+- **Contribution:** Operational requirements, workspace/lane isolation design, shell/CLI authoring and review, and validation against isolated sandbox runs.
+- **Demonstrated Outcome:** Observed isolated temporary-sandbox runs (`3/3 PASS`, `exit 0`) verified consistent source identity across checkout, `/tmp`, and nested directories; parallel PTY sibling sessions with zero residual zombie processes; and passing core contract and proof checks.
+- **Stage:** Active native tooling development · [Read case study](work/native-tooling-and-engineering.md).
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/editorial/native-environments-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="assets/editorial/native-environments-light.png">
+    <img alt="Native Engineering and Computing Environments — Observed isolated SWDAI test suite execution and OS capabilities" src="assets/editorial/native-environments-light.png" width="100%">
+  </picture>
+</p>
+
+<p align="center"><sub>Left: editorial summary recomposed from isolated temporary-sandbox SWDAI test outputs (internal scripts, mission IDs, and host paths omitted).</sub></p>
+
+---
+
+## Human Performance Technology — Riland Performance System
+
+- **Problem:** Combat-sport coaching requires unifying fight-week timelines, weight-category targets, pain/energy alerts, and asymmetric load signals into a structured coaching decision-support workflow without blurring into clinical diagnosis.
+- **Engineering Challenge &amp; Design Decision:** Model sports-science workflows with strict non-clinical boundaries, dual desktop/ringside-mobile usability, and automated calculation, UI, and accessibility verification.
+- **Contribution:** Domain workflow modeling (grounded in kinesiology and combat-sport conditioning), product direction, direct implementation contributions, and Playwright/`axe-core` QA enforcement.
+- **Demonstrated Outcome:** Versioned Next.js, TypeScript, and Supabase application (`v0.62`) featuring readiness alerts, multi-step physical assessments, Brzycki 1RM calculation, 3D anatomical/injury visualization (`three`, `@react-three/fiber`), Dev Container setup, and Vitest/Playwright/`axe-core` suites. Visuals below use synthetic athlete fixtures.
+- **Stage:** Versioned product development (`v0.62`) · [Read case study](work/sportstech-and-performance.md).
 
 <p align="center">
   <picture>
@@ -81,58 +111,62 @@ My engineering approach is shaped by a multidisciplinary background: **universit
 
 ---
 
-## Native Engineering &amp; Computing Environments
+## Systems Engineering &amp; Computing Environments
 
-Beyond conventional web applications, my work centers on **native tooling, shell automation, operating-system administration, and isolated verification environments**:
+Computing environment work is grounded in documented operational practice rather than generic platform claims:
 
-- **Riland SWDAI (Shell-Native Tooling):** Custom CLI and workspace runtime for organizing concurrent development sessions, PTY/lane isolation, and relocatable source execution across desktop and remote surfaces. [Read the native tooling case study](work/native-tooling-and-engineering.md).
-- **Linux &amp; Multi-OS Practice:** Modular provisioning scripts, desktop/GPU tuning, pre-change backup snapshots, and explicit rollback paths across specialized computing environments.
-- **Containers, Isolation &amp; Quality Engineering:** Dockerized workflows, Git worktree hygiene, cgroup/sandbox boundaries, and headless Chromium visual QA—kept local-first and reversible.
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/editorial/native-environments-dark.png">
-    <source media="(prefers-color-scheme: light)" srcset="assets/editorial/native-environments-light.png">
-    <img alt="Native Engineering and Computing Environments — Verified isolated SWDAI test suite execution and OS capabilities" src="assets/editorial/native-environments-light.png" width="100%">
-  </picture>
-</p>
-
-<p align="center"><sub>Left: editorial extracts recomposed from isolated temporary-sandbox SWDAI test runs (internal script names, mission IDs, and host paths omitted).</sub></p>
-
----
-
-## Technology &amp; Research Architecture
-
-Each product, prototype, and research track under **Riland** is maintained with explicit maturity boundaries rather than presenting early concepts as finished systems:
+- **Linux &amp; Windows Operational Practice:** Documented workstation administration, hardware and GPU diagnostic logging, and environment-fit execution across Linux and Windows hosts.
+- **Containerized &amp; Isolated Workflows:** Dev Container configuration for reproducible RPS development, Git worktree isolation, cgroup/sandbox boundaries, and headless Chromium visual QA.
+- **Runtime Recovery &amp; Rollback:** Explicit runtime rollback mechanisms in SWDAI and pre-change backup snapshots for modular configuration scripts (bounded to documented tooling and scripts, without claiming system-wide OS rollback or macOS support).
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/editorial/ecosystem-dark.png">
     <source media="(prefers-color-scheme: light)" srcset="assets/editorial/ecosystem-light.png">
-    <img alt="Riland Technology and Research Architecture — Intelligent Systems, Domain Software, Applied R&D" src="assets/editorial/ecosystem-light.png" width="100%">
+    <img alt="Riland Technology and Research Architecture — Intelligent Systems, Domain Software, Applied R&amp;D" src="assets/editorial/ecosystem-light.png" width="100%">
   </picture>
 </p>
 
-- **Domain Prototypes:** Synthetic SaaS exploration for architecture, engineering, and construction (AEC) studio operations (Next.js + Drizzle/SQLite + deny-default authorization prototype).
-- **Applied R&amp;D (Conceptual / Synthetic):** **RPS Lab** (longitudinal combat-sport performance research design separated from production athlete data), **Riland Labs** (applied AI R&amp;D), and **Riland Education** (evidence-based learning exploration).
-- **Core Stack:** TypeScript · JavaScript · Python · Node.js · React · Next.js · Electron · Shell/Bash · Linux · Docker · SQLite · PostgreSQL · Supabase · Drizzle ORM · Playwright · Vitest · GitHub Actions.
+---
+
+## Technology-to-Project Evidence Map
+
+| Technology / Discipline | Applied Project(s) | Verifiable Evidence / Scope |
+| --- | --- | --- |
+| **TypeScript · React · Next.js** | Sapiens · RPS · Domain Prototypes | Production-structured UIs, synthetic-fixture showcases, typechecked builds |
+| **Electron · Drizzle ORM · SQLite** | Sapiens | Local-first desktop persistence, IPC boundary fixtures, worktree-lease E2E |
+| **Supabase · PostgreSQL** | RPS | Versioned `v0.62` athlete, evaluation, and coaching data workflows |
+| **Three.js (`@react-three/fiber`)** | RPS | 3D anatomical/injury visualization tooling |
+| **Shell / Bash · PTY Isolation** | SWDAI · Linux Practice | Relocatable CLI execution, concurrent PTY sessions, zero zombie processes, runtime rollback |
+| **Vitest · Playwright · `axe-core`** | Sapiens · RPS · SWDAI | Unit/regression suites, E2E browser/isolation checks, accessibility audits, headless Chromium QA |
+| **Dev Containers · Git Worktrees** | RPS · SWDAI · Sapiens | Reproducible RPS Dev Container, isolated worktree leases, sandboxed verification |
+| **Linux &amp; Windows Diagnostics** | Computing Environments | Documented OS/hardware/GPU diagnostics and modular provisioning scripts |
+
+---
+
+## Professional Background
+
+- **Founder &amp; Technology Development (Riland):** Product thesis, systems architecture, invariants, and multi-agent engineering coordination across applied AI, native CLI tooling, and domain software.
+- **Kinesiology (University Studies in Progress):** Domain foundation for biomechanical, load-management, and physical-assessment modeling in human performance software.
+- **Combat-Sport Conditioning &amp; Calisthenics Coaching:** Applied coaching experience informing fight-week workflows, readiness alerts, and non-clinical decision-support design.
+- **International Snowsports Instructor (United States):** Cross-cultural communication, instructional clarity, and high-reliability execution in outdoor operational environments.
 
 ---
 
 ## Collaboration
 
-Open to international remote roles, technical leadership, implementation contracts, and applied research partnerships in **applied AI, product engineering, native developer tooling, quality engineering, and performance technology** from Temuco, Chile. [Connect on LinkedIn](https://www.linkedin.com/in/jriqland/).
+Open to international remote roles, technical leadership, implementation contracts, and applied research partnerships in **applied AI systems, product engineering, native developer tooling, quality engineering, and human performance technology** from Temuco, Chile. [Connect on LinkedIn](https://www.linkedin.com/in/jriqland/).
 
 <details>
 <summary>Resumen en español</summary>
 
-Soy **Joaquín Iván Riquelme Landaeta**, fundador de **Riland**. Diseño y construyo productos de software, herramientas nativas de ingeniería y sistemas de investigación aplicada—combinando **IA aplicada**, **software local-first de escritorio y CLI**, **administración de entornos Linux** y **ciencias del rendimiento humano**.
+Soy **Joaquín Iván Riquelme Landaeta**, fundador de **Riland**. Diseño y construyo productos de software, herramientas nativas de ingeniería y sistemas aplicados de dominio, combinando **IA aplicada**, **software local-first de escritorio y CLI**, **entornos Linux y Windows** y **ciencias del rendimiento humano**.
 
-Mi enfoque integra estudios universitarios de **Kinesiología** (en curso), preparación física en deportes de combate y calistenia, y experiencia internacional como instructor de deportes de nieve en Estados Unidos. Lidero dirección de producto, diseño de sistemas y criterios de validación, combinando implementación directa, desarrollo asistido por IA, coordinación de agentes y verificación basada en evidencia.
+Como fundador y arquitecto de sistemas, defino dirección de producto, invariantes, límites de autoridad y criterios de aceptación, combinando implementación directa, ingeniería asistida por IA, coordinación multi-agente y verificación basada en evidencia.
 
-- **Riland Sapiens:** Aplicación de escritorio Electron local-first para trabajo multi-agente gobernado y trazable ([caso de estudio](work/intelligent-work-systems.md)).
+- **Riland Sapiens:** Sistema local-first para trabajo multi-agente gobernado y trazable ([caso de estudio](work/intelligent-work-systems.md)).
+- **Riland SWDAI y práctica OS:** CLI nativo, aislamiento de sesiones PTY/lanes, mecanismos de rollback de runtime y diagnóstico Linux/Windows ([caso de estudio](work/native-tooling-and-engineering.md)).
 - **Riland Performance System:** Software de entrenamiento y preparación física para deportes de combate (`v0.62`, [caso de estudio](work/sportstech-and-performance.md)).
-- **Riland SWDAI y práctica OS:** Herramientas CLI nativas, aislamiento de sesiones PTY/lanes, automatización Linux reversible y QA aislado ([caso de estudio](work/native-tooling-and-engineering.md)).
 
 [Contacto profesional en LinkedIn](https://www.linkedin.com/in/jriqland/).
 
