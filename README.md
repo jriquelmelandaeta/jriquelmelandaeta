@@ -94,7 +94,7 @@ I design and build software products, native developer tooling, and applied doma
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/editorial/rps-showcase-dark.png">
     <source media="(prefers-color-scheme: light)" srcset="assets/editorial/rps-showcase-light.png">
-    <img alt="Riland Performance System — Coach readiness dashboard, physical assessment output, and mobile view" src="assets/editorial/rps-showcase-light.png" width="100%">
+    <img alt="Riland Performance System — Evaluations history, mobile view, and computed assessment output" src="assets/editorial/rps-showcase-light.png" width="100%">
   </picture>
 </p>
 

@@ -25,7 +25,7 @@ Drawing on university studies in kinesiology (in progress) and practical experie
 
 - **Implemented product (`v0.62`):** Next.js, React, TypeScript, and Supabase application with coach readiness dashboard, multi-step physical assessment form, Brzycki 1RM computation, exercise history, responsive mobile views, and 3D anatomical/injury visualization tooling (`three`, `@react-three/fiber`).
 - **Automated verification:** Maintains Vitest unit/regression suites, Playwright E2E checks, TypeScript typechecking, and `axe-core` accessibility audits.
-- **Publicly demonstrated interfaces:** Portfolio visuals present desktop and mobile views rendered with synthetic athlete fixtures (`Valentina Soto`, `Alex Rivera`).
+- **Publicly demonstrated interfaces:** Portfolio visuals present desktop and mobile evaluation views rendered with synthetic athlete fixtures (`Valentina Soto`).
 
 [View RPS in the portfolio](../README.md#human-performance-technology--riland-performance-system)
 
